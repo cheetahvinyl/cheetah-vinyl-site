@@ -39,6 +39,7 @@ toc = "".join(f'<li><span class="y">{d["year"]}</span><b>{E(d["song"])}</b><i>{E
 
 CSS = """<style>
 .eb{--g:#1e5a3c;--gd:#163f2b;--o:#e3a21a;--c:#f3e6c8;--r:#c4502a}
+.ebwhy{margin:18px 0 22px;padding:16px 18px;border-left:5px solid #e3a21a;background:rgba(243,230,200,.08);border-radius:0 14px 14px 0;font-size:.98rem;line-height:1.55}.ebwhy strong{color:#e3a21a;display:block;margin-bottom:4px}
 .ebhero{background:#1e5a3c url(ebook-cover-fr.jpg) center/0 no-repeat}
 .ebgrid{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:48px;align-items:center}
 .ebcov{position:relative}
@@ -103,6 +104,7 @@ body = f"""<body>
 <div class="kicker">{b("Le livre numérique cheetah vinyl","The cheetah vinyl ebook")}</div>
 <h1>{b("Tu connais la chanson. <em>Pas l’histoire.</em>","You know the song. <em>Not the story.</em>")}</h1>
 <p class="read">{b("<strong>Tu te souviens de ces soirées ?</strong><br>Les copains, les fêtes, les premiers slows, les pistes de danse et ces chansons qu’on connaissait par cœur…<br>Aujourd’hui, tu peux retrouver leurs histoires et replonger dans cette époque.","<strong>Remember those nights?</strong><br>Friends, parties, first slow dances, dance floors and those songs we knew by heart…<br>Today, you can rediscover their stories and dive back into that era.")}</p>
+<div class="ebwhy">{b("<strong>Ces 30 chansons ne sont pas choisies au hasard.</strong>Ce sont les 30 tubes qui ont suscité le plus d’engouement sur notre compte TikTok. Vous les avez aimés, vous avez partagé vos souvenirs. Nous avons voulu leur rendre hommage.","<strong>These 30 songs weren’t picked at random.</strong>They are the 30 hits that sparked the most excitement on our TikTok account. You loved them, you shared your memories. We wanted to pay tribute to them.")}</div>
 <div class="ebprice">{b(PRICE,PRICE_EN)}<small>{b("PDF · téléchargement immédiat","PDF · instant download")}</small></div>
 {BTN}
 <div class="ebsafe">{b("Bientôt en vente · le livre arrivera par e-mail juste après l’achat","On sale soon · the book will arrive by email right after purchase") if SOON else b("Paiement sécurisé · le livre arrive par e-mail juste après l’achat","Secure payment · the book arrives by email right after purchase")}</div>
