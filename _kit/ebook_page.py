@@ -164,7 +164,8 @@ p.addEventListener('click',function(e){var im=e.target.closest('img');if(!im)ret
 function close(){lb.classList.remove('on');document.body.style.overflow=''}
 document.getElementById('eblbx').onclick=close;lb.addEventListener('click',function(e){if(e.target===lb)close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});})();</script>"""
 LD = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
-out = head + CSS + LD + "</head>\n" + body + JSX + tail
+BUYJS = """<script>document.addEventListener('click',function(e){var a=e.target.closest('[data-buy]');if(a&&window.gtag)gtag('event','clic_acheter',{langue:a.getAttribute('data-buy'),transport_type:'beacon'})});</script>"""
+out = head + CSS + LD + "</head>\n" + body + JSX + BUYJS + tail
 out = out.replace('<script async src="https://talk.hyvor.com/embed/embed.js" type="module"></script>', "")
 out = re.sub(r'<script id="ht-init">.*?</script>', "", out, flags=re.S)
 open(os.path.join(ROOT, "ebook.html"), "w").write(out)
