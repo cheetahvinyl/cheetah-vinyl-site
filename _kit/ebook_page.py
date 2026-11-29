@@ -63,6 +63,7 @@ html[lang=en] .ebcov img.fr{display:none} html[lang=en] .ebcov img.en{display:bl
 .ebteas div{background:#fffaf0;border:2px solid #efe3c4;border-radius:18px;padding:20px}
 .ebteas b{display:block;font:800 13px Poppins,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#c4502a;margin-bottom:6px}
 .ebteas p{margin:0;font-size:17px}
+.ebfree{display:inline-block;margin:14px 0 4px;background:#f3e6c8;color:#1a2a1e;font:800 16px Poppins,sans-serif;padding:12px 20px;border-radius:40px;text-decoration:none;border:3px solid #e3a21a}
 .ebpages{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 22px;margin-top:18px;-webkit-overflow-scrolling:touch}
 .ebpages figure{flex:0 0 min(560px,86vw);margin:0;scroll-snap-align:center;cursor:zoom-in}
 .ebpages img[data-l=en]{display:none!important}html[lang=en] .ebpages img[data-l=fr]{display:none!important}html[lang=en] .ebpages img[data-l=en]{display:block!important}
@@ -105,6 +106,7 @@ body = f"""<body>
 <h1>{b("Tu connais la chanson. <em>Pas l’histoire.</em>","You know the song. <em>Not the story.</em>")}</h1>
 <p class="read">{b("<strong>Tu te souviens de ces soirées ?</strong><br>Les copains, les fêtes, les premiers slows, les pistes de danse et ces chansons qu’on connaissait par cœur…<br>Aujourd’hui, tu peux retrouver leurs histoires et replonger dans cette époque.","<strong>Remember those nights?</strong><br>Friends, parties, first slow dances, dance floors and those songs we knew by heart…<br>Today, you can rediscover their stories and dive back into that era.")}</p>
 <div class="ebwhy">{b("<strong>Ces 30 chansons ne sont pas choisies au hasard.</strong>Ce sont des tubes qui t’ont fait réagir sur notre compte TikTok. Tu les as aimés, tu as partagé tes souvenirs. Nous avons voulu leur rendre hommage.","<strong>These 30 songs weren’t picked at random.</strong>They are hits that got you talking on our TikTok account. You loved them, you shared your memories. We wanted to pay tribute to them.")}</div>
+<a class="ebfree" href="extrait.html">{b("📖 Lire gratuitement un extrait","📖 Read a free preview")}</a>
 <div class="ebprice">{b(PRICE,PRICE_EN)}<small>{b("PDF · téléchargement immédiat","PDF · instant download")}</small></div>
 {BTN}
 <div class="ebsafe">{b("Bientôt en vente · le livre arrivera par e-mail juste après l’achat","On sale soon · the book will arrive by email right after purchase") if SOON else b("Paiement sécurisé · le livre arrive par e-mail juste après l’achat","Secure payment · the book arrives by email right after purchase")}</div>
