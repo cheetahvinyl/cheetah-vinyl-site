@@ -25,12 +25,16 @@ pages = "".join(
     for i in range(1, N + 1))
 CSS = """<style>
 .xhero{padding:26px 0 8px}.xhero .wrap{max-width:760px}
-.xk{display:inline-block;background:#c4502a;color:#f3e6c8;font:800 13px Poppins,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:30px;margin:18px 0 12px}
-.xhero h1{font:800 clamp(30px,7vw,48px)/1.08 Poppins,sans-serif;margin:0 0 12px}
-.xhero h1 em{font-style:normal;background:#e3a21a;color:#1a2a1e;padding:0 .2em;border-radius:8px}
-.xhero p{font:500 17px/1.5 Poppins,sans-serif;margin:0 0 6px;opacity:.95}
-.xmeta{font:600 14px Poppins,sans-serif;opacity:.8;margin-top:10px}
-.xgo{display:inline-block;margin-top:16px;background:#e3a21a;color:#1a2a1e;font:800 17px Poppins,sans-serif;padding:14px 24px;border-radius:40px;text-decoration:none}
+.xbig{font:900 clamp(54px,15vw,92px)/.95 Poppins,sans-serif;color:#e3a21a;margin:22px 0 18px;letter-spacing:-.01em;position:relative}
+.xzero{position:absolute;right:0;top:6px;background:#c4502a;color:#f3e6c8;border:4px solid #f3e6c8;border-radius:50%;width:clamp(86px,22vw,120px);height:clamp(86px,22vw,120px);display:flex;align-items:center;justify-content:center;font:900 clamp(26px,7vw,36px) Poppins,sans-serif;transform:rotate(8deg)}
+.xrow{display:flex;gap:18px;align-items:center;margin-bottom:20px}
+.xcov{width:34%;max-width:200px;height:auto;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.35);transform:rotate(-3deg)}
+.xcov[data-l=en]{display:none}html[lang=en] .xcov[data-l=fr]{display:none}html[lang=en] .xcov[data-l=en]{display:block}
+.xlist{list-style:none;margin:0;padding:0;font:500 clamp(16px,4.3vw,20px)/1.35 Poppins,sans-serif}
+.xlist li{padding:7px 0 7px 30px;position:relative}.xlist li:before{content:"✓";position:absolute;left:0;color:#e3a21a;font-weight:900}
+.xgo{display:block;text-align:center;background:#e3a21a;color:#1a2a1e;font:900 clamp(19px,5.4vw,26px) Poppins,sans-serif;padding:20px 18px;border-radius:50px;text-decoration:none;border:4px solid #f3e6c8;box-shadow:0 10px 26px rgba(0,0,0,.3);animation:xp 1.6s ease-in-out infinite;margin-bottom:10px}
+@keyframes xp{50%{transform:scale(1.03)}}
+.xbar{position:sticky;top:0;z-index:20;background:#c4502a;color:#f3e6c8;font:800 15px Poppins,sans-serif;letter-spacing:.06em;display:flex;justify-content:space-between;padding:10px 18px}
 .xread{max-width:760px;margin:0 auto;padding:18px 0 10px}
 .xp{margin:0 0 18px}.xp img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 10px 26px rgba(0,0,0,.22)}
 .xp img[data-l=en]{display:none}html[lang=en] .xp img[data-l=fr]{display:none}html[lang=en] .xp img[data-l=en]{display:block}
@@ -46,12 +50,12 @@ html = f"""{head}{CSS}
 </head>
 {body_open}
 <header class="hero st-hero kmhero eb xhero"><div class="wrap">{top}
-<span class="xk">{b("Extrait gratuit","Free preview")}</span>
-<h1>{b("Lis gratuitement le début du livre <em>avant de te décider.</em>","Read the beginning of the book for free, <em>before you decide.</em>")}</h1>
-<p>{b("3 histoires complètes : <strong>Daddy Cool</strong>, <strong>Le Freak</strong> et <strong>Juicy Fruit</strong>, avec le sommaire et un aperçu du blind test.","3 full stories: <strong>Daddy Cool</strong>, <strong>Le Freak</strong> and <strong>Juicy Fruit</strong>, plus the contents and a peek at the music quiz.")}</p>
-<div class="xmeta">{b("14 pages · sans inscription · fais défiler pour lire","14 pages · no sign-up · scroll to read")}</div>
-<a class="xgo" href="#lire">{b("Commencer la lecture ↓","Start reading ↓")}</a>
+<div class="xbig">{b("EXTRAIT<br>GRATUIT","FREE<br>PREVIEW")}<span class="xzero">0 €</span></div>
+<div class="xrow"><img class="xcov" src="ebook-cover-fr.jpg" data-l="fr" alt="" width="700" height="991"><img class="xcov" src="ebook-cover-en.jpg" data-l="en" alt="" width="700" height="991">
+<ul class="xlist"><li>{b("<b>3 histoires complètes</b> du livre","<b>3 full stories</b> from the book")}</li><li>{b("<b>14 pages</b> à lire ici","<b>14 pages</b> to read right here")}</li><li>{b("<b>Sans inscription</b>, sans paiement","<b>No sign-up</b>, no payment")}</li></ul></div>
+<a class="xgo" href="#lire">{b("📖 LIRE L’EXTRAIT GRATUIT","📖 READ THE FREE PREVIEW")}</a>
 </div></header>
+<div class="xbar" id="xbar">{b("📖 EXTRAIT GRATUIT","📖 FREE PREVIEW")}<span id="xpg">1 / 14</span></div>
 <main class="wrap km">
 <div class="xread" id="lire">{pages}</div>
 <p class="xdl"><span data-l="fr"><a href="extrait-livre-fr.pdf" download>Télécharger l’extrait en PDF</a></span><span data-l="en"><a href="extrait-livre-en.pdf" download>Download the preview as a PDF</a></span></p>
@@ -64,6 +68,7 @@ html = f"""{head}{CSS}
 </section>
 </main>
 <script>(function(){{var q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='fr'){{try{{localStorage.setItem('cv-lang',q)}}catch(e){{}}}}
+var pg=document.getElementById('xpg'),fs=document.querySelectorAll('.xp');if('IntersectionObserver'in window){{var po=new IntersectionObserver(function(es){{es.forEach(function(x){{if(x.isIntersecting)pg.textContent=(Array.prototype.indexOf.call(fs,x.target)+1)+' / '+fs.length}})}},{{rootMargin:'-45% 0px -45% 0px'}});fs.forEach(function(f){{po.observe(f)}})}}
 var e=document.getElementById('xend');if(e&&'IntersectionObserver'in window){{var o=new IntersectionObserver(function(x){{if(x[0].isIntersecting){{if(window.gtag)gtag('event','fin_extrait',{{transport_type:'beacon'}});o.disconnect()}}}});o.observe(e)}}
 document.addEventListener('click',function(ev){{var a=ev.target.closest('[data-buy]');if(a&&window.gtag)gtag('event','clic_acheter',{{langue:a.getAttribute('data-buy'),page:'extrait',transport_type:'beacon'}})}});}})();</script>
 {tail.replace("<script>document.addEventListener('click',function(e){var a=e.target.closest('[data-buy]');if(a&&window.gtag)gtag('event','clic_acheter',{langue:a.getAttribute('data-buy'),transport_type:'beacon'})});</script>","")}"""
