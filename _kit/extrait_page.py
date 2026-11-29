@@ -1,4 +1,4 @@
-"""Génère extrait.html : lecture gratuite de l'extrait du livre (14 pages), puis l'offre.
+"""Génère extrait.html : lecture gratuite de l'extrait du livre (8 pages), puis l'offre.
 Les liens courts /livre (FR) et /book (EN) arrivent ici. Relancer : python3 _kit/extrait_page.py"""
 import os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -9,7 +9,7 @@ top = re.search(r'<div class="top">.*?</div></div>', src, re.S).group(0)
 tail = src[src.find('<nav class="mbar"'):]
 btn = re.search(r'<div class="ebbtns">.*?</div>', src, re.S).group(0)
 T = "Extrait gratuit · Tu connais la chanson. Pas l’histoire. | cheetah vinyl"
-DESC = "Lis gratuitement le début du livre cheetah vinyl : 3 histoires de tubes disco et funk (Daddy Cool, Le Freak, Juicy Fruit), en français ou en anglais."
+DESC = "Lis gratuitement le début du livre cheetah vinyl : l’histoire complète de « Le Freak » de Chic, en français ou en anglais."
 head = re.sub(r"<title>.*?</title>", f"<title>{T}</title>", head, flags=re.S)
 head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{DESC}">', head)
 head = head.replace("https://cheetahvinyl.com/ebook.html", "https://cheetahvinyl.com/extrait.html")
@@ -18,7 +18,7 @@ for k in ("og:title", "twitter:title"):
 for k in ("og:description", "twitter:description"):
     head = re.sub(rf'<meta (property|name)="{k}" content="[^"]*">', lambda m: f'<meta {m.group(1)}="{k}" content="{DESC}">', head)
 def b(fr, en): return f'<span data-l="fr">{fr}</span><span data-l="en">{en}</span>'
-N = 14
+N = 8
 pages = "".join(
     f'<figure class="xp"><img data-l="fr" src="extrait-fr-{i:02d}.jpg" alt="Extrait, page {i}" width="1000" height="1417"{"" if i < 3 else " loading=\"lazy\""}>'
     f'<img data-l="en" src="extrait-en-{i:02d}.jpg" alt="Preview, page {i}" width="1000" height="1417"{"" if i < 3 else " loading=\"lazy\""}></figure>'
@@ -52,15 +52,15 @@ html = f"""{head}{CSS}
 <header class="hero st-hero kmhero eb xhero"><div class="wrap">{top}
 <div class="xbig">{b("EXTRAIT<br>GRATUIT","FREE<br>PREVIEW")}<span class="xzero">0 €</span></div>
 <div class="xrow"><img class="xcov" src="ebook-cover-fr.jpg" data-l="fr" alt="" width="700" height="991"><img class="xcov" src="ebook-cover-en.jpg" data-l="en" alt="" width="700" height="991">
-<ul class="xlist"><li>{b("<b>3 histoires complètes</b> du livre","<b>3 full stories</b> from the book")}</li><li>{b("<b>14 pages</b> à lire ici","<b>14 pages</b> to read right here")}</li><li>{b("<b>Sans inscription</b>, sans paiement","<b>No sign-up</b>, no payment")}</li></ul></div>
+<ul class="xlist"><li>{b("<b>1 histoire complète</b> : <b>Le Freak</b>","<b>1 full story</b>: <b>Le Freak</b>")}</li><li>{b("<b>8 pages</b> à lire ici","<b>8 pages</b> to read right here")}</li><li>{b("<b>Sans inscription</b>, sans paiement","<b>No sign-up</b>, no payment")}</li></ul></div>
 <a class="xgo" href="#lire">{b("📖 LIRE L’EXTRAIT GRATUIT","📖 READ THE FREE PREVIEW")}</a>
 </div></header>
-<div class="xbar" id="xbar">{b("📖 EXTRAIT GRATUIT","📖 FREE PREVIEW")}<span id="xpg">1 / 14</span></div>
+<div class="xbar" id="xbar">{b("📖 EXTRAIT GRATUIT","📖 FREE PREVIEW")}<span id="xpg">1 / {N}</span></div>
 <main class="wrap km">
 <div class="xread" id="lire">{pages}</div>
 <p class="xdl"><span data-l="fr"><a href="extrait-livre-fr.pdf" download>Télécharger l’extrait en PDF</a></span><span data-l="en"><a href="extrait-livre-en.pdf" download>Download the preview as a PDF</a></span></p>
 <section class="xend" id="xend">
-<h2>{b("Tu veux lire les 27 autres histoires ?","Want to read the other 27 stories?")}</h2>
+<h2>{b("Tu veux lire les 29 autres histoires ?","Want to read the other 29 stories?")}</h2>
 <p>{b("Le livre complet : 30 tubes, 108 pages, le blind test avec ses réponses et la playlist Spotify.","The full book: 30 hits, 106 pages, the music quiz with answers and the Spotify playlist.")}</p>
 <div class="ebprice">{b("9,90 €","€9.90")}</div>
 {btn}
