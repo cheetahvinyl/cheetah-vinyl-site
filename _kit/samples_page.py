@@ -31,7 +31,10 @@ pages = "".join(
     f'<figure class="xp"><img data-l="fr" src="samples-fr-{i:02d}.jpg" alt="Guide, page {i}" width="1000" height="1476"{"" if i < 3 else " loading=\"lazy\""}>'
     f'<img data-l="en" src="samples-en-{i:02d}.jpg" alt="Guide, page {i}" width="1000" height="1476"{"" if i < 3 else " loading=\"lazy\""}></figure>'
     for i in range(1, N + 1))
-one(r'<div class="xread" id="lire">.*?</div>\n', '<div class="xread" id="lire">' + pages + '</div>\n')
+DLTOP = ('<style>#lire{scroll-margin-top:58px}.xdlb{display:none;flex-wrap:wrap;text-align:center;align-items:center;justify-content:center;gap:4px 10px;margin:0 0 20px;padding:16px 18px;border-radius:50px;background:#1c4630;color:#f3e6c8;font:800 clamp(16px,4.6vw,20px) Poppins,sans-serif;text-decoration:none;border:3px solid #e3a21a;box-shadow:0 8px 20px rgba(0,0,0,.18)}html:not([lang=en]) .xdlb[data-l=fr],html[lang=en] .xdlb[data-l=en]{display:flex}.xdlb small{font-weight:500;opacity:.85}</style>'
+    + '<a class="xdlb" data-l="fr" href="30-samples-funk-fr.pdf" download>⬇️ Télécharger le guide <small>(PDF gratuit)</small></a>'
+    + '<a class="xdlb" data-l="en" href="30-funk-samples-en.pdf" download>⬇️ Download the guide <small>(free PDF)</small></a>')
+one(r'<div class="xread" id="lire">.*?</div>\n', '<div class="xread" id="lire">' + DLTOP + pages + '</div>\n')
 one(r'<p class="xdl">.*?</p>', '<p class="xdl">' + b('<a href="30-samples-funk-fr.pdf" download>Télécharger le guide en PDF</a>', '<a href="30-funk-samples-en.pdf" download>Download the guide as a PDF</a>') + '</p>')
 one(r'<section class="xend" id="xend">\s*<h2>.*?</h2>\s*<p>.*?</p>',
     '<section class="xend" id="xend">\n<h2>' + b("Tu veux les histoires complètes ?", "Want the full stories?") + '</h2>\n<p>'
