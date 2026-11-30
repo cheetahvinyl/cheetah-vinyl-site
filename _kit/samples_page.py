@@ -38,10 +38,11 @@ DLTOP = ('<style>#lire{scroll-margin-top:58px}.xdlb{display:none;flex-wrap:wrap;
 one(r'<div class="xread" id="lire">.*?</div>\n', '<div class="xread" id="lire">' + DLTOP + pages + '</div>\n')
 one(r'<p class="xdl">.*?</p>', '<p class="xdl">' + b('<a href="30-samples-funk-fr.pdf" download>Télécharger le guide en PDF</a>', '<a href="30-funk-samples-en.pdf" download>Download the guide as a PDF</a>') + '</p>')
 one(r'<section class="xend" id="xend">\s*<h2>.*?</h2>\s*<p>.*?</p>',
-    '<section class="xend" id="xend">\n<h2>' + b("Tu veux les histoires complètes ?", "Want the full stories?") + '</h2>\n<p>'
-    + b("Notre livre raconte 30 tubes funk, disco et boogie en détail : 108 pages, le blind test avec ses réponses et la playlist Spotify.",
-        "Our book tells 30 funk, disco and boogie hits in detail: 106 pages, the music quiz with answers and the Spotify playlist.") + '</p>')
-one(r'<a class="xmore" href="ebook.html">.*?</a>', '<a class="xmore" href="extrait.html">' + b("Lire un extrait gratuit du livre →", "Read a free preview of the book →") + '</a>')
+    '<section class="xend" id="xend">\n<style>.xecov{display:block;width:min(240px,60%);height:auto;margin:0 auto 22px;border:8px solid #f3e6c8;border-radius:6px;box-shadow:0 12px 26px rgba(0,0,0,.35);transform:rotate(-3deg)}.xecov[data-l=en]{display:none}html[lang=en] .xecov[data-l=fr]{display:none}html[lang=en] .xecov[data-l=en]{display:block}.xend .xsee{display:inline-block;margin-top:14px;color:#e3a21a;font:800 17px Poppins,sans-serif}</style>'
+    + '<a href="ebook.html" data-sales="1"><img class="xecov" src="ebook-cover-fr.jpg" data-l="fr" alt="Couverture du livre Tu connais la chanson. Pas l’histoire." width="700" height="992" loading="lazy"><img class="xecov" src="ebook-cover-en.jpg" data-l="en" alt="Cover of the book You Know the Song. Not the Story." width="700" height="992" loading="lazy"></a>'
+    + '<h2>' + b("Vous avez aimé découvrir les samples ?", "Enjoyed discovering the samples?") + '</h2>\n<p>'
+    + b("Découvrez maintenant les histoires de 30 chansons mythiques.", "Now discover the stories of 30 legendary songs.") + '</p>')
+one(r'<a class="xmore" href="ebook.html">.*?</a>', '<a class="xsee" href="ebook.html">' + b("Découvrir le livre →", "Discover the book →") + '</a><br><a class="xmore" href="extrait.html">' + b("Lire un extrait gratuit du livre", "Read a free preview of the book") + '</a>')
 s = s.replace("gtag('event','fin_extrait'", "gtag('event','fin_guide_samples'").replace("page:'extrait'", "page:'samples'")
 open(os.path.join(ROOT, "samples.html"), "w", encoding="utf-8").write(s)
 for d, lang, t in (("samples", "fr", "Le guide gratuit : 30 samples qui ont marqué l’histoire du funk"), ("samples-en", "en", "The free guide: 30 samples that shaped funk history")):
