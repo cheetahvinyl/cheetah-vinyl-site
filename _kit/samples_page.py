@@ -1,0 +1,52 @@
+"""Génère samples.html : le guide gratuit « 30 samples célèbres venus du funk » (34 pages), puis l'offre du livre.
+Part de extrait.html. Liens courts /samples (FR) et /samples-en (EN). Relancer : python3 _kit/samples_page.py"""
+import os, re
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+s = open(os.path.join(ROOT, "extrait.html"), encoding="utf-8").read()
+def b(fr, en): return f'<span data-l="fr">{fr}</span><span data-l="en">{en}</span>'
+T = "Guide gratuit · 30 samples célèbres venus du funk | cheetah vinyl"
+DESC = "Le guide gratuit cheetah vinyl : 30 tubes rap, pop et électro, et le disque funk qui se cache dans chacun. À lire ici ou à télécharger, en français ou en anglais."
+s = re.sub(r"<title>.*?</title>", f"<title>{T}</title>", s, count=1, flags=re.S)
+s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{DESC}">', s)
+for k in ("og:title", "twitter:title"):
+    s = re.sub(rf'<meta (property|name)="{k}" content="[^"]*">', lambda m: f'<meta {m.group(1)}="{k}" content="{T}">', s)
+for k in ("og:description", "twitter:description"):
+    s = re.sub(rf'<meta (property|name)="{k}" content="[^"]*">', lambda m: f'<meta {m.group(1)}="{k}" content="{DESC}">', s)
+s = s.replace("https://cheetahvinyl.com/extrait.html", "https://cheetahvinyl.com/samples.html")
+s = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="https://cheetahvinyl.com/samples-fr-01.jpg">', s)
+s = re.sub(r'<script type="application/ld\+json">.*?</script>', '', s, count=1, flags=re.S)
+N = 34
+def one(pattern, new, flags=re.S):
+    global s
+    assert re.search(pattern, s, flags), pattern
+    s = re.sub(pattern, lambda m: new, s, count=1, flags=flags)
+one(r'<div class="xbig">.*?</div>', '<div class="xbig">' + b("30 SAMPLES<br>GRATUIT", "30 SAMPLES<br>FREE") + '<span class="xzero">0 €</span></div>')
+one(r'<div class="xrow">.*?</ul></div>',
+    '<div class="xrow"><img class="xcov" src="samples-fr-01.jpg" data-l="fr" alt="" width="1000" height="1476"><img class="xcov" src="samples-en-01.jpg" data-l="en" alt="" width="1000" height="1476">'
+    '<ul class="xlist"><li>' + b("<b>30 tubes</b> et le disque funk caché dedans", "<b>30 hits</b> and the funk record hiding inside") + '</li><li>'
+    + b("<b>34 pages</b> à lire ici", "<b>34 pages</b> to read right here") + '</li><li>' + b("<b>Sans inscription</b>, sans paiement", "<b>No sign-up</b>, no payment") + '</li></ul></div>')
+one(r'<a class="xgo" href="#lire">.*?</a>', '<a class="xgo" href="#lire">' + b("🎧 LIRE LE GUIDE GRATUIT", "🎧 READ THE FREE GUIDE") + '</a>')
+one(r'<div class="xbar" id="xbar">.*?</div>', '<div class="xbar" id="xbar">' + b("🎧 GUIDE GRATUIT", "🎧 FREE GUIDE") + f'<span id="xpg">1 / {N}</span></div>')
+pages = "".join(
+    f'<figure class="xp"><img data-l="fr" src="samples-fr-{i:02d}.jpg" alt="Guide, page {i}" width="1000" height="1476"{"" if i < 3 else " loading=\"lazy\""}>'
+    f'<img data-l="en" src="samples-en-{i:02d}.jpg" alt="Guide, page {i}" width="1000" height="1476"{"" if i < 3 else " loading=\"lazy\""}></figure>'
+    for i in range(1, N + 1))
+one(r'<div class="xread" id="lire">.*?</div>\n', '<div class="xread" id="lire">' + pages + '</div>\n')
+one(r'<p class="xdl">.*?</p>', '<p class="xdl">' + b('<a href="30-samples-funk-fr.pdf" download>Télécharger le guide en PDF</a>', '<a href="30-funk-samples-en.pdf" download>Download the guide as a PDF</a>') + '</p>')
+one(r'<section class="xend" id="xend">\s*<h2>.*?</h2>\s*<p>.*?</p>',
+    '<section class="xend" id="xend">\n<h2>' + b("Tu veux les histoires complètes ?", "Want the full stories?") + '</h2>\n<p>'
+    + b("Notre livre raconte 30 tubes funk, disco et boogie en détail : 108 pages, le blind test avec ses réponses et la playlist Spotify.",
+        "Our book tells 30 funk, disco and boogie hits in detail: 106 pages, the music quiz with answers and the Spotify playlist.") + '</p>')
+one(r'<a class="xmore" href="ebook.html">.*?</a>', '<a class="xmore" href="extrait.html">' + b("Lire un extrait gratuit du livre →", "Read a free preview of the book →") + '</a>')
+s = s.replace("gtag('event','fin_extrait'", "gtag('event','fin_guide_samples'").replace("page:'extrait'", "page:'samples'")
+open(os.path.join(ROOT, "samples.html"), "w", encoding="utf-8").write(s)
+for d, lang, t in (("samples", "fr", "Guide gratuit : 30 samples célèbres venus du funk"), ("samples-en", "en", "Free guide: 30 famous samples born in funk")):
+    os.makedirs(os.path.join(ROOT, d), exist_ok=True)
+    u = f"/samples.html?lang={lang}"
+    open(os.path.join(ROOT, d, "index.html"), "w", encoding="utf-8").write(
+        f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{t}</title>\n'
+        f'<meta name="robots" content="noindex"><link rel="canonical" href="https://cheetahvinyl.com/samples.html">\n'
+        f'<meta http-equiv="refresh" content="0; url={u}">\n'
+        f"<script>var q=location.search.slice(1);location.replace('{u}'+(q?'&'+q:'')+location.hash)</script></head>\n"
+        f'<body><a href="{u}">cheetahvinyl.com/samples.html</a></body></html>\n')
+print("samples.html", len(s))
