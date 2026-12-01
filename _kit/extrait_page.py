@@ -1,3 +1,4 @@
+# ATTENTION (1er déc. 2026) : extrait.html et ebook.html ont été modifiés à la main (bloc de fin, « Bien plus qu’un livre », FAQ). Ne pas relancer ce script sans reporter ces changements.
 """Génère extrait.html : lecture gratuite de l'extrait du livre (8 pages), puis l'offre.
 Les liens courts /livre (FR) et /book (EN) arrivent ici. Relancer : python3 _kit/extrait_page.py"""
 import os, re

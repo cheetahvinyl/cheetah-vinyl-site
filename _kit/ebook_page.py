@@ -1,3 +1,4 @@
+# ATTENTION (1er déc. 2026) : extrait.html et ebook.html ont été modifiés à la main (bloc de fin, « Bien plus qu’un livre », FAQ). Ne pas relancer ce script sans reporter ces changements.
 """Génère ebook.html (page de vente du livre) à partir du gabarit partenariats.html.
 Modifier BUY_FR / BUY_EN / PRICE puis relancer : python3 _kit/ebook_page.py"""
 import json, html, re, os
