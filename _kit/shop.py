@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Supermarché cheetah vinyl : barre des rayons en haut, bloc livre (achat direct) + rayons
+en bas de chaque histoire, bouton livre dans la barre mobile. Idempotent (marqueurs)."""
+import re, glob, os, sys
+os.chdir(os.path.dirname(os.path.abspath(__file__)) + "/..")
+
+NAV_CSS = ("<style>.cvs-top{display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap;"
+ "background:#10291c;padding:8px max(16px,env(safe-area-inset-left,0px));scrollbar-width:none;"
+ "font:600 14px Poppins,sans-serif;position:relative;z-index:30}.cvs-top::-webkit-scrollbar{display:none}"
+ ".cvs-top a{color:#f3e6c8;text-decoration:none;padding:7px 12px;border-radius:999px;flex:none}"
+ ".cvs-top a:hover{background:rgba(243,230,200,.12)}.cvs-top .h{font-weight:800;margin-right:4px;padding-left:0}"
+ ".cvs-top .b{background:#e3a21a;color:#14301f;font-weight:800}.cvs-top .b:hover{background:#f0b43a}</style>")
+NAV = ('<!--CVSNAV--><nav class="cvs-top" aria-label="Rayons / Sections">' + NAV_CSS +
+ '<a class="h" href="/">cheetah vinyl</a>'
+ '<a class="b" href="/ebook.html?utm_source=site&amp;utm_medium=nav&amp;utm_campaign=livre">📖 <span data-l="fr">Le livre · 9,90 €</span><span data-l="en">The book · €9.90</span></a>'
+ '<a href="/#histoires"><span data-l="fr">Histoires</span><span data-l="en">Stories</span></a>'
+ '<a href="/#africa">Africa</a><a href="/#reggae">Reggae</a>'
+ '<a href="/#guides">🎁 <span data-l="fr">Guides offerts</span><span data-l="en">Free guides</span></a>'
+ '</nav><!--/CVSNAV-->')
+
+SHOP_CSS = ("<style>.cvs{background:#1c4630;color:#f3e6c8;border-radius:22px;padding:24px;margin:34px auto 10px;max-width:1100px;font-family:Poppins,sans-serif}"
+ ".cvs .bk{display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:center}"
+ ".cvs .cv img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 10px 22px rgba(0,0,0,.35);transform:rotate(-2deg)}"
+ ".cvs .k{font:700 12px Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e3a21a}"
+ ".cvs h2{color:#f3e6c8!important;margin:.25em 0 .3em!important;font-size:clamp(22px,3vw,28px)!important;line-height:1.15}"
+ ".cvs p{margin:0 0 12px;font-size:16px;line-height:1.5}"
+ ".cvs .pr{display:inline-block;background:#f3e6c8;color:#14301f;font-weight:800;border-radius:10px;padding:2px 12px;margin-bottom:12px}"
+ ".cvs .bt{display:flex;flex-wrap:wrap;gap:10px;align-items:center}"
+ ".cvs .buy{display:inline-block;background:#e3a21a;color:#14301f;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 22px}"
+ ".cvs .buy.alt{background:transparent;color:#f3e6c8;border:2px solid #e3a21a;padding:10px 20px}"
+ ".cvs .fr{display:block;margin-top:12px;color:#f3e6c8;font-weight:600}"
+ ".cvs .ry{margin-top:22px;padding-top:18px;border-top:1px solid rgba(243,230,200,.2)}"
+ ".cvs .ry .k{margin-bottom:10px}.cvs .rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}"
+ ".cvs .rg a{display:block;background:rgba(10,30,20,.45);border:1px solid rgba(243,230,200,.18);border-radius:14px;padding:12px 14px;color:#f3e6c8;text-decoration:none}"
+ ".cvs .rg a:hover{border-color:#e3a21a}.cvs .rg b{display:block;font-size:15px}.cvs .rg small{color:#cfc3a5;font-size:13px}"
+ "@media(max-width:560px){.cvs{padding:18px}.cvs .bk{grid-template-columns:90px 1fr;gap:14px}}</style>")
+
+def shop(slug):
+    u = lambda dest, lang: f"{dest}?lang={lang}&amp;utm_source=site&amp;utm_medium=article&amp;utm_campaign=livre&amp;utm_content={slug}"
+    return ('<!--CVSHOP--><aside class="cvs" aria-label="Le livre et les rayons / The book and sections">' + SHOP_CSS +
+     '<div class="bk">'
+     f'<a class="cv" href="{u("ebook.html","fr")}" data-l="fr"><img src="ebook-cover-fr.jpg" alt="Couverture du livre Tu connais la chanson. Pas l’histoire." width="700" height="991" loading="lazy"></a>'
+     f'<a class="cv" href="{u("ebook.html","en")}" data-l="en"><img src="ebook-cover-en.jpg" alt="Cover of the book You know the song. Not the story." width="700" height="991" loading="lazy"></a>'
+     '<div><div class="k"><span data-l="fr">Le livre cheetah vinyl</span><span data-l="en">The cheetah vinyl book</span></div>'
+     '<h2><span data-l="fr">Tu connais la chanson. Pas l’histoire.</span><span data-l="en">You know the song. Not the story.</span></h2>'
+     '<p><span data-l="fr">30 chansons cultes de la soul, du funk et du disco racontées de l’intérieur, avec une playlist Spotify et un blind test.</span><span data-l="en">30 iconic soul, funk and disco songs told from the inside, with a Spotify playlist and a music quiz.</span></p>'
+     '<span class="pr"><span data-l="fr">9,90 €</span><span data-l="en">€9.90</span></span>'
+     '<div class="bt"><a class="buy" href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter le livre</span><span data-l="en">Buy (French edition)</span> 🇫🇷</a>'
+     '<a class="buy alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Édition anglaise</span><span data-l="en">Buy the English edition</span> 🇬🇧</a></div>'
+     f'<span data-l="fr"><a class="fr" href="{u("extrait.html","fr")}">📖 Lire le premier chapitre gratuit →</a></span>'
+     f'<span data-l="en"><a class="fr" href="{u("extrait.html","en")}">📖 Read the first chapter free →</a></span>'
+     '</div></div>'
+     '<div class="ry"><div class="k"><span data-l="fr">Aussi chez cheetah vinyl</span><span data-l="en">Also at cheetah vinyl</span></div><div class="rg">'
+     '<a href="/#histoires"><b><span data-l="fr">Histoires soul, funk & disco</span><span data-l="en">Soul, funk & disco stories</span></b><small><span data-l="fr">Derrière les tubes</span><span data-l="en">Behind the hits</span></small></a>'
+     '<a href="/#africa"><b>Cheetah Africa</b><small><span data-l="fr">Musique africaine 1950–1999</span><span data-l="en">African music 1950–1999</span></small></a>'
+     '<a href="/#reggae"><b>Cheetah Reggae</b><small><span data-l="fr">Ska, roots, dancehall</span><span data-l="en">Ska, roots, dancehall</span></small></a>'
+     '<a href="/africa100.html"><b>🎁 <span data-l="fr">Guide offert</span><span data-l="en">Free guide</span></b><small><span data-l="fr">100 albums africains</span><span data-l="en">100 African albums</span></small></a>'
+     '<a href="/reggae100.html"><b>🎁 <span data-l="fr">Guide offert</span><span data-l="en">Free guide</span></b><small><span data-l="fr">100 albums reggae</span><span data-l="en">100 reggae albums</span></small></a>'
+     '</div></div>'
+     "<script>document.querySelectorAll('.cvs [data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"
+     "try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'clic-acheter-'+l+'-histoire',title:'Clic Acheter (histoire)',event:true})}catch(e){}"
+     f"try{{if(window.gtag)gtag('event','clic_acheter',{{langue:l,page:'{slug}',transport_type:'beacon'}})}}catch(e){{}}}})}})</script>"
+     '</aside><!--/CVSHOP-->')
+
+MBAR_OLD = '<a href="news.html">News</a>'
+MBAR_NEW = '<a href="/ebook.html?utm_source=site&amp;utm_medium=mbar&amp;utm_campaign=livre">📖 <span data-l="fr">Livre</span><span data-l="en">Book</span></a>'
+
+only = sys.argv[1:]
+files = only or sorted(glob.glob("*.html"))
+stats = dict(nav=0, shop=0, mbar=0)
+for f in files:
+    if f.startswith("google") or f == "index.html":
+        continue
+    t = open(f, encoding="utf-8").read(); o = t
+    t = re.sub(r"<!--CVSNAV-->.*?<!--/CVSNAV-->", "", t, flags=re.S)
+    t = re.sub(r"<!--CVSHOP-->.*?<!--/CVSHOP-->", "", t, flags=re.S)
+    t = re.sub(r"<body([^>]*)>", lambda m: m.group(0) + NAV, t, count=1); stats["nav"] += 1
+    if '<section id="recit">' in t:
+        slug = f[:-5]
+        t = re.sub(r"<!--CVBOOK--><aside class=\"cvbk\".*?</aside>", "", t, flags=re.S)
+        if '<nav class="mbar"' in t:
+            t = t.replace('<nav class="mbar"', shop(slug) + '\n<nav class="mbar"', 1)
+        else:
+            t = t.replace("<footer", shop(slug) + "\n<footer", 1)
+        stats["shop"] += 1
+    if MBAR_OLD in t:
+        t = t.replace(MBAR_OLD, MBAR_NEW, 1); stats["mbar"] += 1
+    if t != o:
+        open(f, "w", encoding="utf-8").write(t)
+print(stats)
