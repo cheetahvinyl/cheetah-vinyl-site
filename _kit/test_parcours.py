@@ -42,7 +42,7 @@ for f in sorted(glob.glob("*.html")):
     pages[f] = dict(
         links=sorted(internal - {f}), broken=broken,
         buy=("payhip.com/b/" in t), nav=("<!--CVSNAV-->" in t) or f == "index.html",
-        shop=("<!--CVSHOP-->" in t), story=('<section id="recit">' in t),
+        shop=("<!--CVSHOP-->" in t), mid=("<!--CVMID-->" in t), story=('<section id="recit">' in t),
         book_link=bool(re.search(r'href="/?(ebook|extrait)\.html', t)))
 
 idx = open("index.html", encoding="utf-8").read()
@@ -114,7 +114,7 @@ PROFILS = {  # goûts (poids par rayon), attention (pages max), porte d'entrée
  "chercheur de guide": dict(fin=.7, w=dict(guide=5, africa=2, reggae=2, livre=1.5, soul=1, accueil=1, autre=.3), att=(1, 5), entree="guide"),
  "veut le livre":      dict(fin=.8, w=dict(livre=6, soul=1, accueil=1, africa=.5, reggae=.5, guide=.5, autre=.2), att=(1, 4), entree="livre"),
  "curieux (accueil)":  dict(fin=.5, w=dict(soul=2, africa=2, reggae=2, guide=2, livre=2, accueil=1, autre=.5), att=(2, 8), entree="accueil"),
- "lien partagé, pressé": dict(fin=.3, w=dict(soul=1, africa=1, reggae=1, guide=1, livre=1, accueil=1, autre=.5), att=(1, 2), entree="story"),
+ "lien partagé, pressé": dict(fin=.3, debut=.7, w=dict(soul=1, africa=1, reggae=1, guide=1, livre=1, accueil=1, autre=.5), att=(1, 2), entree="story"),
  "arrive sur une page rare": dict(fin=.5, w=dict(soul=1, africa=1, reggae=1, guide=1, livre=1, accueil=2, autre=.5), att=(1, 4), entree="autre"),
 }
 MIX = [("fan soul/funk", 22), ("fan musique africaine", 22), ("fan reggae", 10), ("chercheur de guide", 10),
@@ -138,7 +138,9 @@ for i in range(N):
         if pages[cur]["nav"] and first_offer is None: first_offer = step + 1      # bouton « Livre 9,90 € » en haut
         if pages[cur]["buy"] and first_buy is None:
             # en haut de page : vu tout de suite ; en fin d'histoire ou de guide : seulement s'il lit jusqu'au bout
-            if cur in TOP_BUY or rnd.random() < P["fin"]: first_buy = step + 1
+            # encart au milieu du récit : vu si le visiteur lit le début (hypothèse « debut »)
+            if cur in TOP_BUY or (pages[cur]["mid"] and rnd.random() < P.get("debut", .9)) or rnd.random() < P["fin"]:
+                first_buy = step + 1
         links = pages[cur]["links"]
         if not links: break
         wts = [P["w"].get(pages[l]["cat"], .3) for l in links]
@@ -160,7 +162,7 @@ report = dict(
   pages_sans_achat=[(p, pages[p]["cat"]) for p in no_buy], pages_sans_rayons=no_nav,
   impasses=dead, liens_casses=broken,
   visiteurs=N, vu_offre=sum(v["vu_offre"] for v in visits), vu_achat=sum(v["vu_achat"] for v in visits),
-  hypothese_lecture_jusqu_au_bout={k: v["fin"] for k, v in PROFILS.items()},
+  hypothese_lecture_jusqu_au_bout={k: v["fin"] for k, v in PROFILS.items()}, hypothese_lecture_du_debut={k: v.get("debut", .9) for k, v in PROFILS.items()},
   pages_avant_achat_mediane=statistics.median([v["premier_achat"] for v in visits if v["premier_achat"]] or [0]),
   par_profil={k: dict(n=len(v), vu_achat=sum(x["vu_achat"] for x in v), pages_moy=round(sum(x["pages"] for x in v)/len(v), 1)) for k, v in per.items()},
   visiteurs_sans_achat=[dict(profil=v["profil"], chemin=v["chemin"]) for v in missed],

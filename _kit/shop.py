@@ -6,7 +6,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)) + "/..")
 
 NAV_CSS = ("<style>.cvs-top{display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap;"
  "background:#10291c;padding:8px max(16px,env(safe-area-inset-left,0px));scrollbar-width:none;"
- "font:600 14px Poppins,sans-serif;position:relative;z-index:30}.cvs-top::-webkit-scrollbar{display:none}"
+ "font:600 14px Poppins,sans-serif;position:relative;z-index:30;box-sizing:border-box;width:100%;max-width:100vw;align-self:stretch;flex:none}.cvs-top::-webkit-scrollbar{display:none}"
  ".cvs-top a{color:#f3e6c8;text-decoration:none;padding:7px 12px;border-radius:999px;flex:none}"
  ".cvs-top a:hover{background:rgba(243,230,200,.12)}.cvs-top .h{font-weight:800;margin-right:4px;padding-left:0}"
  ".cvs-top .b{background:#e3a21a;color:#14301f;font-weight:800}.cvs-top .b:hover{background:#f0b43a}</style>")
@@ -62,6 +62,22 @@ def shop(slug):
      f"try{{if(window.gtag)gtag('event','clic_acheter',{{langue:l,page:'{slug}',transport_type:'beacon'}})}}catch(e){{}}}})}})</script>"
      '</aside><!--/CVSHOP-->')
 
+
+MID_CSS = ("<style>.cvm{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:#1c4630;color:#f3e6c8;border-radius:16px;padding:12px 16px;margin:22px 0;font:500 15px/1.4 Poppins,sans-serif}"
+ ".cvm .t{flex:1 1 220px}.cvm b{color:#e3a21a}.cvm a{display:inline-block;background:#e3a21a;color:#14301f;font-weight:800;text-decoration:none;border-radius:999px;padding:9px 16px;white-space:nowrap}"
+ ".cvm a.alt{background:transparent;color:#f3e6c8;border:2px solid #e3a21a;padding:7px 14px}</style>")
+def mid(slug):
+    return ('<!--CVMID--><aside class="cvm" aria-label="Le livre / The book">' + MID_CSS +
+     '<span class="t">📖 <b><span data-l="fr">Le livre cheetah vinyl</span><span data-l="en">The cheetah vinyl book</span></b> · '
+     '<span data-l="fr">30 chansons, 30 histoires · 9,90 €</span><span data-l="en">30 songs, 30 stories · €9.90</span></span>'
+     '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
+     '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">English</span><span data-l="en">Buy (EN)</span> 🇬🇧</a>'
+     "<script>document.currentScript.parentNode.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"
+     "try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'clic-acheter-'+l+'-histoire-milieu',title:'Clic Acheter (milieu histoire)',event:true})}catch(e){}"
+     f"try{{if(window.gtag)gtag('event','clic_acheter',{{langue:l,page:'{slug}',position:'milieu',transport_type:'beacon'}})}}catch(e){{}}}})}})</script>"
+     '</aside><!--/CVMID-->')
+
+EXTRA = {"news.html", "partenariats.html", "404.html"}  # pages hors histoires qui reçoivent aussi le bloc livre
 MBAR_OLD = '<a href="news.html">News</a>'
 MBAR_NEW = '<a href="/ebook.html?utm_source=site&amp;utm_medium=mbar&amp;utm_campaign=livre">📖 <span data-l="fr">Livre</span><span data-l="en">Book</span></a>'
 
@@ -74,14 +90,26 @@ for f in files:
     t = open(f, encoding="utf-8").read(); o = t
     t = re.sub(r"<!--CVSNAV-->.*?<!--/CVSNAV-->", "", t, flags=re.S)
     t = re.sub(r"<!--CVSHOP-->.*?<!--/CVSHOP-->", "", t, flags=re.S)
+    t = re.sub(r"<!--CVMID-->.*?<!--/CVMID-->", "", t, flags=re.S)
     t = re.sub(r"<body([^>]*)>", lambda m: m.group(0) + NAV, t, count=1); stats["nav"] += 1
     if '<section id="recit">' in t:
         slug = f[:-5]
+        i = t.find('<section id="recit">'); end = t.find("</section>", i); k = i
+        for _ in range(2):  # après le 2e paragraphe du récit (avant la fin de lecture des pressés)
+            k = t.find("</p>", k + 1)
+        if 0 < k < end:
+            k += 4; t = t[:k] + mid(slug) + t[k:]; stats["mid"] = stats.get("mid", 0) + 1
         t = re.sub(r"<!--CVBOOK--><aside class=\"cvbk\".*?</aside>", "", t, flags=re.S)
         if '<nav class="mbar"' in t:
             t = t.replace('<nav class="mbar"', shop(slug) + '\n<nav class="mbar"', 1)
         else:
             t = t.replace("<footer", shop(slug) + "\n<footer", 1)
+        stats["shop"] += 1
+    elif f in EXTRA:
+        slug = f[:-5]
+        if '<nav class="mbar"' in t: t = t.replace('<nav class="mbar"', shop(slug) + '\n<nav class="mbar"', 1)
+        elif "<footer" in t: t = t.replace("<footer", shop(slug) + "\n<footer", 1)
+        else: t = t.replace("</body>", shop(slug) + "\n</body>", 1)
         stats["shop"] += 1
     if MBAR_OLD in t:
         t = t.replace(MBAR_OLD, MBAR_NEW, 1); stats["mbar"] += 1
