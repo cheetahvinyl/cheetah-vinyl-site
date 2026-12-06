@@ -45,8 +45,8 @@ def shop(slug):
      '<h2><span data-l="fr">Tu connais la chanson. Pas l’histoire.</span><span data-l="en">You know the song. Not the story.</span></h2>'
      '<p><span data-l="fr">30 chansons cultes de la soul, du funk et du disco racontées de l’intérieur, avec une playlist Spotify et un blind test.</span><span data-l="en">30 iconic soul, funk and disco songs told from the inside, with a Spotify playlist and a music quiz.</span></p>'
      '<span class="pr"><span data-l="fr">9,90 €</span><span data-l="en">€9.90</span></span>'
-     '<div class="bt"><a class="buy" href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter le livre</span><span data-l="en">Buy (French edition)</span> 🇫🇷</a>'
-     '<a class="buy alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Édition anglaise</span><span data-l="en">Buy the English edition</span> 🇬🇧</a></div>'
+     '<div class="bt"><a class="buy" href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter FR</span><span data-l="en">Buy FR</span> 🇫🇷</a>'
+     '<a class="buy alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter EN</span><span data-l="en">Buy EN</span> 🇬🇧</a></div>'
      f'<span data-l="fr"><a class="fr" href="{u("extrait.html","fr")}">📖 Lire le premier chapitre gratuit →</a></span>'
      f'<span data-l="en"><a class="fr" href="{u("extrait.html","en")}">📖 Read the first chapter free →</a></span>'
      '</div></div>'
@@ -68,10 +68,10 @@ MID_CSS = ("<style>.cvm{display:flex;flex-wrap:wrap;align-items:center;gap:10px 
  ".cvm a.alt{background:transparent;color:#f3e6c8;border:2px solid #e3a21a;padding:7px 14px}</style>")
 def mid(slug):
     return ('<!--CVMID--><aside class="cvm" aria-label="Le livre / The book">' + MID_CSS +
-     '<span class="t">📖 <b><span data-l="fr">Le livre cheetah vinyl</span><span data-l="en">The cheetah vinyl book</span></b> · '
-     '<span data-l="fr">30 chansons, 30 histoires · 9,90 €</span><span data-l="en">30 songs, 30 stories · €9.90</span></span>'
-     '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
-     '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">English</span><span data-l="en">Buy (EN)</span> 🇬🇧</a>'
+     '<span class="t">📖 <b><span data-l="fr">Le livre</span><span data-l="en">The book</span></b> · '
+     '<span data-l="fr">L’histoire derrière 30 tubes soul, funk &amp; disco · Livre numérique · 9,90 €</span><span data-l="en">The story behind 30 soul, funk &amp; disco hits · Ebook · €9.90</span></span>'
+     '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter FR</span><span data-l="en">Buy FR</span> 🇫🇷</a>'
+     '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter EN</span><span data-l="en">Buy EN</span> 🇬🇧</a>'
      "<script>document.currentScript.parentNode.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"
      "try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'clic-acheter-'+l+'-histoire-milieu',title:'Clic Acheter (milieu histoire)',event:true})}catch(e){}"
      f"try{{if(window.gtag)gtag('event','clic_acheter',{{langue:l,page:'{slug}',position:'milieu',transport_type:'beacon'}})}}catch(e){{}}}})}})</script>"
