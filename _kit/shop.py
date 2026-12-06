@@ -34,7 +34,7 @@ SHOP_CSS = ("<style>.cvs{background:#1c4630;color:#f3e6c8;border-radius:22px;pad
  ".cvs .rg a{display:block;background:rgba(10,30,20,.45);border:1px solid rgba(243,230,200,.18);border-radius:14px;padding:12px 14px;color:#f3e6c8;text-decoration:none}"
  ".cvs .rg a:hover{border-color:#e3a21a}.cvs .rg b{display:block;font-size:15px}.cvs .rg small{color:#cfc3a5;font-size:13px}"
  ".cvs .rs{font-size:13px;color:#cfc3a5;margin:10px 0 0}.cvs .sp{font-size:13px;color:#e3a21a;font-weight:600;margin:0 0 10px}"
- ".cvs .pv{margin-top:18px}.cvs .pv .k{margin-bottom:8px}.cvs .pg{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}.cvs .pg::-webkit-scrollbar{display:none}"
+ ".cvs{box-sizing:border-box;max-width:min(1100px,calc(100vw - 24px))}.cvs .pv{margin-top:18px;min-width:0;max-width:100%}.cvs .pv .k{margin-bottom:8px}.cvs .pg{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}.cvs .pg::-webkit-scrollbar{display:none}"
  ".cvs .pg a{flex:none}.cvs .pg img{width:120px;height:170px;object-fit:cover;border-radius:6px;display:block;box-shadow:0 6px 14px rgba(0,0,0,.3)}"
  ".cvs .pg small{display:block;font-size:12px;color:#cfc3a5;margin-top:4px;max-width:120px}"
  "@media(max-width:560px){.cvs{padding:18px}.cvs .bk{grid-template-columns:90px 1fr;gap:14px}}</style>")
