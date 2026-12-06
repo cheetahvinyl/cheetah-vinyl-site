@@ -1,11 +1,13 @@
 """Met à jour le bandeau « Nouvelle histoire » de la page d'accueil
-avec la première carte de la section #histoires (la plus récente).
+avec la carte de la section #histoires qui porte le badge NOUVEAU (sinon la première).
 Usage : python3 _kit/latest.py   (depuis la racine du site)"""
 import re,os
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"
 s=open(ROOT+"index.html",encoding="utf-8").read()
 sec=s[s.index('id="histoires"'):]
-c=re.search(r'<a class="story" href="([^"]+)"><div class="art"><img [^>]*?src="([^"]+)" alt="([^"]*)".*?<div class="who">(.*?)</div><div class="meta">(.*?) · (\d{4})</div><p class="hook">(.*?)</p>',sec,re.S)
+_end=sec.index('</section>'); _cards=re.findall(r'<a class="story".*?</a>',sec[:_end],re.S)
+_new=[x for x in _cards if 'NOUVEAU' in x]  # la plus récente porte le badge NOUVEAU (les cartes sont classées par ordre alphabétique)
+c=re.search(r'<a class="story" href="([^"]+)"><div class="art"><img [^>]*?src="([^"]+)" alt="([^"]*)".*?<div class="who">(.*?)</div><div class="meta">(.*?) · (\d{4})</div><p class="hook">(.*?)</p>',(_new or _cards)[0],re.S)
 href,img,alt,who,song,year,hook=c.groups()
 page=open(ROOT+href,encoding="utf-8").read()
 v=re.search(r'<div class="watch"><a href="([^"]+)"',page)
