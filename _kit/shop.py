@@ -33,6 +33,10 @@ SHOP_CSS = ("<style>.cvs{background:#1c4630;color:#f3e6c8;border-radius:22px;pad
  ".cvs .ry .k{margin-bottom:10px}.cvs .rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}"
  ".cvs .rg a{display:block;background:rgba(10,30,20,.45);border:1px solid rgba(243,230,200,.18);border-radius:14px;padding:12px 14px;color:#f3e6c8;text-decoration:none}"
  ".cvs .rg a:hover{border-color:#e3a21a}.cvs .rg b{display:block;font-size:15px}.cvs .rg small{color:#cfc3a5;font-size:13px}"
+ ".cvs .rs{font-size:13px;color:#cfc3a5;margin:10px 0 0}.cvs .sp{font-size:13px;color:#e3a21a;font-weight:600;margin:0 0 10px}"
+ ".cvs .pv{margin-top:18px}.cvs .pv .k{margin-bottom:8px}.cvs .pg{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}.cvs .pg::-webkit-scrollbar{display:none}"
+ ".cvs .pg a{flex:none}.cvs .pg img{width:120px;height:170px;object-fit:cover;border-radius:6px;display:block;box-shadow:0 6px 14px rgba(0,0,0,.3)}"
+ ".cvs .pg small{display:block;font-size:12px;color:#cfc3a5;margin-top:4px;max-width:120px}"
  "@media(max-width:560px){.cvs{padding:18px}.cvs .bk{grid-template-columns:90px 1fr;gap:14px}}</style>")
 
 def shop(slug):
@@ -44,12 +48,19 @@ def shop(slug):
      '<div><div class="k"><span data-l="fr">Le livre cheetah vinyl</span><span data-l="en">The cheetah vinyl book</span></div>'
      '<h2><span data-l="fr">Tu connais la chanson. Pas l’histoire.</span><span data-l="en">You know the song. Not the story.</span></h2>'
      '<p><span data-l="fr">30 chansons cultes de la soul, du funk et du disco racontées de l’intérieur, avec une playlist Spotify et un blind test.</span><span data-l="en">30 iconic soul, funk and disco songs told from the inside, with a Spotify playlist and a music quiz.</span></p>'
+     '<p class="sp"><span data-l="fr">Par cheetah vinyl · plus de 49 000 abonnés sur TikTok, Facebook et Instagram</span><span data-l="en">By cheetah vinyl · 49,000+ followers on TikTok, Facebook and Instagram</span></p>'
      '<span class="pr"><span data-l="fr">9,90 €</span><span data-l="en">€9.90</span></span>'
      '<div class="bt"><a class="buy" href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
      '<a class="buy alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
+     '<p class="rs"><span data-l="fr">🔒 Paiement sécurisé · PDF lisible sur téléphone · reçu par e-mail juste après l’achat</span><span data-l="en">🔒 Secure payment · PDF readable on your phone · arrives by email right after purchase</span></p>'
      f'<span data-l="fr"><a class="fr" href="{u("extrait.html","fr")}">📖 Lire le premier chapitre gratuit →</a></span>'
      f'<span data-l="en"><a class="fr" href="{u("extrait.html","en")}">📖 Read the first chapter free →</a></span>'
      '</div></div>'
+     '<div class="pv"><div class="k"><span data-l="fr">Feuillette le livre</span><span data-l="en">Flip through the book</span></div><div class="pg">'
+     + ''.join(f'<a href="{u("ebook.html",l)}#ebpages" data-l="{l}"><img src="ebook-thumb-{i}-{l}.jpg" alt="{a}" width="240" height="340" loading="lazy"><small>{a}</small></a>'
+       for l,i,a in (('fr',1,'Le chapitre « Daddy Cool »'),('fr',3,'Le sommaire des 30 chansons'),('fr',2,'Le chapitre « Juicy Fruit »'),
+                     ('en',1,'The “Daddy Cool” chapter'),('en',3,'The contents: 30 songs'),('en',2,'The “Juicy Fruit” chapter')))
+     + '</div></div>'
      '<div class="ry"><div class="k"><span data-l="fr">Aussi chez cheetah vinyl</span><span data-l="en">Also at cheetah vinyl</span></div><div class="rg">'
      '<a href="/#histoires"><b><span data-l="fr">Histoires soul, funk & disco</span><span data-l="en">Soul, funk & disco stories</span></b><small><span data-l="fr">Derrière les tubes</span><span data-l="en">Behind the hits</span></small></a>'
      '<a href="/#africa"><b>Cheetah Africa</b><small><span data-l="fr">Musique africaine 1950–1999</span><span data-l="en">African music 1950–1999</span></small></a>'
@@ -69,7 +80,7 @@ MID_CSS = ("<style>.cvm{display:flex;flex-wrap:wrap;align-items:center;gap:10px 
 def mid(slug):
     return ('<!--CVMID--><aside class="cvm" aria-label="Le livre / The book">' + MID_CSS +
      '<span class="t">📖 <b><span data-l="fr">Le livre</span><span data-l="en">The book</span></b> · '
-     '<span data-l="fr">L’histoire derrière 30 tubes soul, funk &amp; disco · Livre numérique · 9,90 €</span><span data-l="en">The story behind 30 soul, funk &amp; disco hits · Ebook · €9.90</span></span>'
+     '<span data-l="fr">L’histoire derrière 30 tubes soul, funk &amp; disco · Livre numérique (PDF), reçu par e-mail tout de suite · 9,90 €</span><span data-l="en">The story behind 30 soul, funk &amp; disco hits · Ebook (PDF), sent by email instantly · €9.90</span></span>'
      '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
      '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a>'
      "<script>document.currentScript.parentNode.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"
