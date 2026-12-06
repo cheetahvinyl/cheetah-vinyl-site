@@ -78,6 +78,15 @@ def mid(slug):
      '</aside><!--/CVMID-->')
 
 EXTRA = {"news.html", "partenariats.html", "404.html"}  # pages hors histoires qui reçoivent aussi le bloc livre
+
+GUIDES = {"africa100.html", "reggae100.html"}   # encart livre dès le 2e écran (en plus du bloc de fin)
+EBQ = ('<!--CVEBQ--><div class="ebq"><style>.ebq{display:none;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:14px 0 6px}'
+ '.ebq b{font:800 26px Poppins,sans-serif;color:#e3a21a;margin-right:4px}.ebq a{display:inline-block;background:#e3a21a;color:#14301f;font:800 15px Poppins,sans-serif;text-decoration:none;border-radius:999px;padding:10px 16px}'
+ '.ebq a.alt{background:transparent;color:#f3e6c8;border:2px solid #e3a21a;padding:8px 14px}@media(max-width:759px){.ebq{display:flex}}</style>'
+ '<b><span data-l="fr">9,90 €</span><span data-l="en">€9.90</span></b>'
+ '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
+ '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div><!--/CVEBQ-->')
+
 MBAR_OLD = '<a href="news.html">News</a>'
 MBAR_NEW = '<a href="/ebook.html?utm_source=site&amp;utm_medium=mbar&amp;utm_campaign=livre">📖 <span data-l="fr">Livre</span><span data-l="en">Book</span></a>'
 
@@ -91,6 +100,13 @@ for f in files:
     t = re.sub(r"<!--CVSNAV-->.*?<!--/CVSNAV-->", "", t, flags=re.S)
     t = re.sub(r"<!--CVSHOP-->.*?<!--/CVSHOP-->", "", t, flags=re.S)
     t = re.sub(r"<!--CVMID-->.*?<!--/CVMID-->", "", t, flags=re.S)
+    t = re.sub(r"<!--CVEBQ-->.*?<!--/CVEBQ-->", "", t, flags=re.S)
+    if f in GUIDES and '<main class="wrap km">' in t:
+        t = t.replace('<main class="wrap km">', '<main class="wrap km">' + mid(f[:-5]), 1); stats["guide_mid"] = stats.get("guide_mid", 0) + 1
+    if f == "ebook.html" and '<div class="kicker">' in t:
+        t = t.replace('<div class="kicker">', EBQ + '<div class="kicker">', 1)
+        t = t.replace('<span data-l="fr">Acheter le livre</span><span data-l="en">Buy the French edition</span>', '<span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span>')
+        t = t.replace('<span data-l="fr">Édition anglaise</span><span data-l="en">Buy the English edition</span>', '<span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span>')
     t = re.sub(r"<body([^>]*)>", lambda m: m.group(0) + NAV, t, count=1); stats["nav"] += 1
     if '<section id="recit">' in t:
         slug = f[:-5]

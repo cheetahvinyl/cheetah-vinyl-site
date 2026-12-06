@@ -44,7 +44,8 @@ for f in sorted(glob.glob(ROOT+"*.html")):
             title=re.sub('<[^>]+>','',h1.group(1)) if h1 else ''
             who=re.sub('<[^>]+>','',h1.group(2)) if h1 else ''
             net='TikTok' if kind=='tiktok' else 'Instagram'
-            acc='@cheetah_vinyl' if kind=='tiktok' else ('@cheetah_vinyl_africa' if 'africa-' in f else '@cheetah_vinyl')
+            ma=re.match(r'https://www\.tiktok\.com/(@[^/]+)/',w.group(1))
+            acc=ma.group(1) if ma else ('@cheetah_vinyl_africa' if 'africa-' in f else '@cheetah_vinyl')
             L=lambda fr,en:f'<span data-l="fr">{fr}</span><span data-l="en">{en}</span>'
             txt=(f'<div class="vt"><div class="vk">{L("La vidéo","The video")}</div>'
                  f'<h2>{L("L’histoire en vidéo","The story on video")}</h2>'
@@ -53,7 +54,13 @@ for f in sorted(glob.glob(ROOT+"*.html")):
             sec=(f'<section class="vtop" aria-label="Vidéo">{CSS}{txt}<div class="vframe"><div class="vbox"><button type="button" aria-label="Lire la vidéo / Play the video" data-src="{src}" '
                  f'onclick="var f=document.createElement(\'iframe\');f.src=this.dataset.src;f.allow=\'autoplay; encrypted-media; fullscreen; picture-in-picture\';f.allowFullscreen=true;f.title=\'Vidéo\';this.replaceWith(f)">'
                  f'{poster}<span class="vh">{net} · {acc}</span><span class="pl"></span><span class="vb">{who}<br>{title}</span></button></div></div></section>\n')
-            s=s.replace('<main class="wrap">\n','<main class="wrap">\n'+sec,1) if '<main class="wrap">\n' in s else s.replace('<main class="wrap">','<main class="wrap">'+sec,1)
+            # la vidéo vient APRÈS le récit : le visiteur arrive de TikTok, il l'a déjà vue ; le récit et l'encart livre
+            # restent ainsi dans les deux premiers écrans (74 % de l'attention, NN/g 2018)
+            i=s.find('<section id="recit">'); j=s.find('</section>',i) if i>=0 else -1
+            if j>=0:
+                j+=len('</section>'); s=s[:j]+'\n'+sec+s[j:]
+            else:
+                s=s.replace('<main class="wrap">\n','<main class="wrap">\n'+sec,1) if '<main class="wrap">\n' in s else s.replace('<main class="wrap">','<main class="wrap">'+sec,1)
             n+=1
     open(f,"w",encoding="utf-8").write(s)
 print(n,"vidéos intégrées")
