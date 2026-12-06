@@ -21,9 +21,11 @@ s=re.sub(r'<section class="newband".*?</section>',lambda m:band,s,count=1,flags=
 open(ROOT+"index.html","w",encoding="utf-8").write(s)
 print("Nouvelle histoire :",who,"–",song,year)
 
-# --- Dernière histoire Cheetah Africa (première carte numérotée de #africa), juste après le bandeau précédent
+# --- Dernière histoire Cheetah Africa (carte au numéro Nº le plus élevé de #africa), juste après le bandeau précédent
 s=open(ROOT+"index.html",encoding="utf-8").read()
 sec=s[s.index('id="africa"'):]
+_af=re.findall(r'<a class="story[^"]*" href="[^"]+"><div class="art"><img [^>]*><span class="badge">Nº \d+</span>.*?</a>',sec[:sec.index('</section>')],re.S)
+sec=max(_af,key=lambda x:int(re.search(r'Nº (\d+)',x).group(1)))  # le numéro le plus élevé (cartes classées par ordre alphabétique)
 c=re.search(r'<a class="story[^"]*" href="([^"]+)"><div class="art"><img [^>]*?src="([^"]+)" alt="([^"]*)"[^>]*><span class="badge">(Nº \d+)</span></div><div class="txt"><div class="who">(.*?)</div><div class="meta">(.*?) · (\d{4})</div><p class="hook">(.*?)</p>',sec,re.S)
 href,img,alt,num,who,song,year,hook=c.groups()
 page=open(ROOT+href,encoding="utf-8").read()
