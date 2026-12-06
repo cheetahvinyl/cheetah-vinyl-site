@@ -365,7 +365,7 @@ document.getElementById('eblbx').onclick=close;lb.addEventListener('click',funct
  var root=document.documentElement;
  function set(l){root.lang=l;document.getElementById('b-fr').setAttribute('aria-pressed',l==='fr');document.getElementById('b-en').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('cv-lang',l)}catch(e){}}
  var saved=null;try{saved=localStorage.getItem('cv-lang')}catch(e){}
- set(saved||((navigator.language||'fr').slice(0,2)==='fr'?'fr':'en'));
+ var q=(location.search.match(/[?&]lang=(fr|en)/)||[])[1];set(q||saved||((navigator.language||'fr').slice(0,2)==='fr'?'fr':'en'));
  document.getElementById('b-fr').onclick=function(){set('fr')};document.getElementById('b-en').onclick=function(){set('en')};
 })();
 </script>
