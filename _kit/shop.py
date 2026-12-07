@@ -52,7 +52,7 @@ def shop(slug):
      '<span class="pr"><span data-l="fr">9,90 €</span><span data-l="en">€9.90</span></span>'
      '<div class="bt"><a class="buy" href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
      '<a class="buy alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
-     '<p class="rs"><span data-l="fr">🔒 Paiement sécurisé · PDF lisible sur téléphone · reçu par e-mail juste après l’achat</span><span data-l="en">🔒 Secure payment · PDF readable on your phone · arrives by email right after purchase</span></p>'
+     '<p class="rs"><span data-l="fr">🔒 Paiement sécurisé · Lisible sur téléphone · reçu par e-mail juste après l’achat</span><span data-l="en">🔒 Secure payment · Readable on your phone · arrives by email right after purchase</span></p>'
      f'<span data-l="fr"><a class="fr" href="{u("extrait.html","fr")}">📖 Lire le premier chapitre gratuit →</a></span>'
      f'<span data-l="en"><a class="fr" href="{u("extrait.html","en")}">📖 Read the first chapter free →</a></span>'
      '</div></div>'
@@ -80,7 +80,7 @@ MID_CSS = ("<style>.cvm{display:flex;flex-wrap:wrap;align-items:center;gap:10px 
 def mid(slug):
     return ('<!--CVMID--><aside class="cvm" aria-label="Le livre / The book">' + MID_CSS +
      '<span class="t">📖 <b><span data-l="fr">Le livre</span><span data-l="en">The book</span></b> · '
-     '<span data-l="fr">L’histoire derrière 30 tubes soul, funk &amp; disco · Livre numérique (PDF), reçu par e-mail tout de suite · 9,90 €</span><span data-l="en">The story behind 30 soul, funk &amp; disco hits · Ebook (PDF), sent by email instantly · €9.90</span></span>'
+     '<span data-l="fr">L’histoire derrière 30 tubes soul, funk &amp; disco · Reçu par e-mail tout de suite · 9,90 €</span><span data-l="en">The story behind 30 soul, funk &amp; disco hits · Sent by email instantly · €9.90</span></span>'
      '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
      '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a>'
      "<script>document.currentScript.parentNode.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"

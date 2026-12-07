@@ -33,10 +33,10 @@ pages = "".join(
     f'<img data-l="en" src="africa100-en-{i:02d}.jpg" alt="Guide, page {i}" width="1000" height="1476"{"" if i < 3 else " loading=\"lazy\""}></figure>'
     for i in range(1, N + 1))
 DLTOP = ('<style>#lire{scroll-margin-top:58px}.xdlb{display:none;flex-wrap:wrap;text-align:center;align-items:center;justify-content:center;gap:4px 10px;margin:0 0 20px;padding:16px 18px;border-radius:50px;background:#e3a21a;color:#1a2a1e;font:800 clamp(16px,4.6vw,20px) Poppins,sans-serif;text-decoration:none;border:3px solid #f3e6c8;box-shadow:0 8px 20px rgba(0,0,0,.18)}html:not([lang=en]) .xdlb[data-l=fr],html[lang=en] .xdlb[data-l=en]{display:flex}.xdlb small{font-weight:500;opacity:.85}</style>'
-    + '<a class="xdlb" data-l="fr" href="100-albums-africains-fr.pdf" download>⬇️ Télécharger le guide <small>(PDF gratuit)</small></a>'
-    + '<a class="xdlb" data-l="en" href="100-african-albums-en.pdf" download>⬇️ Download the guide <small>(free PDF)</small></a>')
+    + '<a class="xdlb" data-l="fr" href="100-albums-africains-fr.pdf" download>⬇️ Télécharger le guide <small>(gratuit)</small></a>'
+    + '<a class="xdlb" data-l="en" href="100-african-albums-en.pdf" download>⬇️ Download the guide <small>(free)</small></a>')
 one(r'<div class="xread" id="lire">.*?</div>\n', '<div class="xread" id="lire">' + DLTOP + pages + '</div>\n')
-one(r'<p class="xdl">.*?</p>', '<p class="xdl">' + b('<a href="100-albums-africains-fr.pdf" download>Télécharger le guide en PDF</a>', '<a href="100-african-albums-en.pdf" download>Download the guide as a PDF</a>') + '</p>')
+one(r'<p class="xdl">.*?</p>', '<p class="xdl">' + b('<a href="100-albums-africains-fr.pdf" download>Télécharger le guide</a>', '<a href="100-african-albums-en.pdf" download>Download the guide</a>') + '</p>')
 one(r'<section class="xend" id="xend">\s*<h2>.*?</h2>\s*<p>.*?</p>',
     '<section class="xend" id="xend">\n<style>.xecov{display:block;width:min(240px,60%);height:auto;margin:0 auto 22px;border:8px solid #f3e6c8;border-radius:6px;box-shadow:0 12px 26px rgba(0,0,0,.35);transform:rotate(-3deg)}.xecov[data-l=en]{display:none}html[lang=en] .xecov[data-l=fr]{display:none}html[lang=en] .xecov[data-l=en]{display:block}.xend .xsee{display:inline-block;margin-top:14px;color:#e3a21a;font:800 17px Poppins,sans-serif}</style>'
     + '<a href="ebook.html" data-sales="1"><img class="xecov" src="ebook-cover-fr.jpg" data-l="fr" alt="Couverture du livre Tu connais la chanson. Pas l’histoire." width="700" height="992" loading="lazy"><img class="xecov" src="ebook-cover-en.jpg" data-l="en" alt="Cover of the book You Know the Song. Not the Story." width="700" height="992" loading="lazy"></a>'

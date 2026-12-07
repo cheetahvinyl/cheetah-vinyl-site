@@ -59,7 +59,7 @@ html = f"""{head}{CSS}
 <div class="xbar" id="xbar">{b("📖 EXTRAIT GRATUIT","📖 FREE PREVIEW")}<span id="xpg">1 / {N}</span></div>
 <main class="wrap km">
 <div class="xread" id="lire">{pages}</div>
-<p class="xdl"><span data-l="fr"><a href="extrait-livre-fr.pdf" download>Télécharger l’extrait en PDF</a></span><span data-l="en"><a href="extrait-livre-en.pdf" download>Download the preview as a PDF</a></span></p>
+<p class="xdl"><span data-l="fr"><a href="extrait-livre-fr.pdf" download>Télécharger l’extrait</a></span><span data-l="en"><a href="extrait-livre-en.pdf" download>Download the preview</a></span></p>
 <section class="xend" id="xend">
 <h2>{b("Tu veux lire les 29 autres histoires ?","Want to read the other 29 stories?")}</h2>
 <p>{b("Le livre complet : 30 tubes, 108 pages, le blind test avec ses réponses et la playlist Spotify.","The full book: 30 hits, 106 pages, the music quiz with answers and the Spotify playlist.")}</p>

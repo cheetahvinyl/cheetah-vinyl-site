@@ -13,7 +13,7 @@ tpl = open(os.path.join(ROOT, "partenariats.html")).read()
 head = tpl[:tpl.find("<body")]
 tail = tpl[tpl.find('<nav class="mbar"'):]
 T = "Tu connais la chanson. Pas l’histoire. | Le livre cheetah vinyl"
-DESC = "Le livre numérique cheetah vinyl : 30 tubes disco, funk et soul de 1976 à 1989, leurs histoires cachées, 30 photos et illustrations, et un blind test avec sa playlist Spotify."
+DESC = "Le livre cheetah vinyl : 30 tubes disco, funk et soul de 1976 à 1989, leurs histoires cachées, 30 photos et illustrations, et un blind test avec sa playlist Spotify."
 head = re.sub(r"<title>.*?</title>", f"<title>{T}</title>", head, flags=re.S)
 head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{DESC}">', head)
 head = head.replace("https://cheetahvinyl.com/partenariats.html", "https://cheetahvinyl.com/ebook.html")
@@ -103,12 +103,12 @@ body = f"""<body>
 <div class="ebgrid">
 <div class="ebcov"><img class="fr" src="ebook-cover-fr.jpg" alt="Couverture du livre Tu connais la chanson. Pas l’histoire." width="700" height="991"><img class="en" src="ebook-cover-en.jpg" alt="Cover of the book You know the song. Not the story." width="700" height="991"><div class="ebbadge">{b("Le livre","The book")}</div></div>
 <div>
-<div class="kicker">{b("Le livre numérique cheetah vinyl","The cheetah vinyl ebook")}</div>
+<div class="kicker">{b("Le livre cheetah vinyl","The cheetah vinyl book")}</div>
 <h1>{b("Tu connais la chanson. <em>Pas l’histoire.</em>","You know the song. <em>Not the story.</em>")}</h1>
 <p class="read">{b("<strong>Tu te souviens de ces soirées ?</strong><br>Les copains, les fêtes, les premiers slows, les pistes de danse et ces chansons qu’on connaissait par cœur…<br>Aujourd’hui, tu peux retrouver leurs histoires et replonger dans cette époque.","<strong>Remember those nights?</strong><br>Friends, parties, first slow dances, dance floors and those songs we knew by heart…<br>Today, you can rediscover their stories and dive back into that era.")}</p>
 <div class="ebwhy">{b("<strong>Ces 30 chansons ne sont pas choisies au hasard.</strong>Ce sont des tubes qui t’ont fait réagir sur notre compte TikTok. Tu les as aimés, tu as partagé tes souvenirs. Nous avons voulu leur rendre hommage.","<strong>These 30 songs weren’t picked at random.</strong>They are hits that got you talking on our TikTok account. You loved them, you shared your memories. We wanted to pay tribute to them.")}</div>
 <a class="ebfree" href="extrait.html">{b("📖 LIRE L’EXTRAIT GRATUIT","📖 READ THE FREE PREVIEW")}<small>{b("1 histoire complète · 0 €","1 full story · €0")}</small></a>
-<div class="ebprice">{b(PRICE,PRICE_EN)}<small>{b("PDF · téléchargement immédiat","PDF · instant download")}</small></div>
+<div class="ebprice">{b(PRICE,PRICE_EN)}<small>{b("Reçu par e-mail tout de suite","Sent by email instantly")}</small></div>
 {BTN}
 <div class="ebsafe">{b("Bientôt en vente · le livre arrivera par e-mail juste après l’achat","On sale soon · the book will arrive by email right after purchase") if SOON else b("Paiement sécurisé · le livre arrive par e-mail juste après l’achat","Secure payment · the book arrives by email right after purchase")}</div>
 <ul class="ebchips"><li>{b("108 pages","108 pages")}</li><li>{b("30 histoires vérifiées","30 fact-checked stories")}</li><li>{b("30 photos et illustrations","30 photos & illustrations")}</li><li>{b("Blind test + playlist Spotify","Music quiz + Spotify playlist")}</li><li>{b("Français ou anglais","French or English")}</li></ul>
@@ -140,13 +140,13 @@ body = f"""<body>
 
 <section class="ebsec ebquiz">
 <div><h2>{b("Le blind test du Cheetah Club","The Cheetah Club music quiz")}</h2>
-<p>{b("30 questions pour ta prochaine soirée, avec les réponses. La playlist Spotify du jeu est prête : les 30 titres dans l’ordre du livre, en un clic depuis le PDF.","30 questions for your next party, with the answers. The quiz’s Spotify playlist is ready: all 30 tracks in book order, one tap away from the PDF.")}</p></div>
+<p>{b("30 questions pour ta prochaine soirée, avec les réponses. La playlist Spotify du jeu est prête : les 30 titres dans l’ordre du livre, en un clic depuis le livre.","30 questions for your next party, with the answers. The quiz’s Spotify playlist is ready: all 30 tracks in book order, one tap away from the book.")}</p></div>
 <div style="font-size:64px">🎧</div>
 </section>
 
 <section class="ebsec ebfaq">
 <h2>{b("Questions fréquentes","FAQ")}</h2>
-<details><summary>{b("Comment je reçois le livre ?","How do I get the book?")}</summary><p>{b("Juste après le paiement, tu reçois un lien de téléchargement par e-mail. C’est un fichier PDF.","Right after payment you receive a download link by email. It’s a PDF file.")}</p></details>
+<details><summary>{b("Comment je reçois le livre ?","How do I get the book?")}</summary><p>{b("Juste après le paiement, tu reçois un lien de téléchargement par e-mail. Il se lit sur téléphone, tablette ou ordinateur.","Right after payment you receive a download link by email. You can read it on your phone, tablet or computer.")}</p></details>
 <details><summary>{b("Je peux le lire sur mon téléphone ?","Can I read it on my phone?")}</summary><p>{b("Oui : téléphone, tablette ou ordinateur. Le format est pensé pour l’écran, et tu peux aussi l’imprimer.","Yes: phone, tablet or computer. It’s designed for screens, and you can print it too.")}</p></details>
 <details><summary>{b("Il existe en anglais ?","Is it available in English?")}</summary><p>{b("Oui, il y a deux éditions : française et anglaise. Le contenu est le même.","Yes, there are two editions: French and English, with the same content.")}</p></details>
 <details><summary>{b("C’est une bonne idée de cadeau ?","Does it make a good gift?")}</summary><p>{b("Pour quelqu’un qui a dansé sur ces disques, oui. Et le blind test fait une animation toute prête pour un anniversaire.","For anyone who danced to these records, yes. And the music quiz is a ready-made game for a birthday party.")}</p></details>
