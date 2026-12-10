@@ -28,6 +28,10 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Le Kumpo, masque sacré de Casamance | Cheetah Africa", "description": "Lanières de rônier, bâton sur la tête, identité secrète : l’histoire du Kumpo, masque popularisé par les Diolas de Casamance au Sénégal.", "inLanguage": ["fr", "en"], "image": "https://cheetahvinyl.com/img-kumpo.jpg", "url": "https://cheetahvinyl.com/kumpo-casamance.html", "author": {"@type": "Organization", "name": "cheetah vinyl", "url": "https://cheetahvinyl.com/"}, "publisher": {"@type": "Organization", "name": "cheetah vinyl", "logo": {"@type": "ImageObject", "url": "https://cheetahvinyl.com/img-logo.png"}}, "citation": ["https://en.wikipedia.org/wiki/Kumpo", "https://www.seneplus.com/societe/le-kumpo-symbole-dune-symbiose-ethnique"]}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" href="img-logo.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1c4630">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&family=DM+Serif+Display:ital@0;1&display=swap">
@@ -247,5 +251,6 @@ html:not([lang="en"]) [data-l="fr"],html[lang="en"] [data-l="en"]{display:revert
 <!--CONSENT--><style>#cvc{position:fixed;left:8px;right:8px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:9999;max-width:560px;margin:0 auto;background:#163c28;color:#f3e6c8;border:1px solid #e3a21a;border-radius:14px;padding:8px 10px 8px 14px;font:500 13px/1.35 Poppins,system-ui,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.3);display:flex;align-items:center;gap:10px}#cvc[hidden]{display:none}#cvc p{margin:0;flex:1}#cvc .b{display:flex;gap:6px;flex:none}#cvc button{border-radius:999px;padding:7px 12px;font:700 13px Poppins,system-ui,sans-serif;cursor:pointer;border:1px solid #f3e6c8}#cvc .y{background:#e3a21a;color:#1a3a28;border-color:#e3a21a}#cvc .n{background:transparent;color:#f3e6c8}@media(min-width:900px){#cvc{bottom:16px}}</style>
 <div id="cvc" role="dialog" aria-live="polite" aria-label="Cookies" hidden><p><span data-l="fr">Cookies de mesure d'audience (Google Analytics), seulement avec votre accord.</span><span data-l="en">Audience cookies (Google Analytics), only with your consent.</span></p><div class="b"><button class="y" type="button" data-c="granted"><span data-l="fr">Accepter</span><span data-l="en">Accept</span></button><button class="n" type="button" data-c="denied"><span data-l="fr">Refuser</span><span data-l="en">Decline</span></button></div></div>
 <script>(function(){var b=document.getElementById('cvc'),v=null;try{v=localStorage.getItem('cv_consent')}catch(e){}if(!v)b.hidden=false;b.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;var c=t.getAttribute('data-c');try{localStorage.setItem('cv_consent',c)}catch(e){}if(c==='granted')gtag('consent','update',{analytics_storage:'granted'});b.hidden=true;});})();</script><!--/CONSENT-->
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js"));</script>
 </body>
 </html>
