@@ -88,6 +88,78 @@ def mid(slug):
      f"try{{if(window.gtag)gtag('event','clic_acheter',{{langue:l,page:'{slug}',position:'milieu',transport_type:'beacon'}})}}catch(e){{}}}})}})</script>"
      '</aside><!--/CVMID-->')
 
+
+BOOK = {"boney-m-daddy-cool","emotions-best-of-my-love","a-taste-of-honey-boogie-oogie-oogie","chic-le-freak",
+ "cheryl-lynn-got-to-be-real","gloria-gaynor-i-will-survive","earth-wind-fire-september","jacksons-blame-it-on-the-boogie",
+ "whispers-and-the-beat-goes-on","sugarhill-gang-rappers-delight","patrick-hernandez-born-to-be-alive","kool-and-the-gang-ladies-night",
+ "anita-ward-ring-my-bell","george-benson-give-me-the-night","brothers-johnson-stomp","yarbrough-peoples-dont-stop-the-music",
+ "odyssey-going-back-to-my-roots","imagination-just-an-illusion","patrice-rushen-forget-me-nots","fat-larrys-band-act-like-you-know",
+ "indeep-last-night-a-dj-saved-my-life","shalamar-a-night-to-remember","oliver-cheatham-get-down-saturday-night","mtume-juicy-fruit",
+ "break-machine-street-dance","rufus-chaka-khan-aint-nobody","cherrelle-alexander-oneal-saturday-love","mac-band-roses-are-red",
+ "womack-womack-teardrops","technotronic-pump-up-the-jam"}
+
+END_CSS = ("<style>.cve{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;background:#1c4630;color:#f3e6c8;border-radius:20px;padding:22px;margin:30px 0 8px;font:500 15px/1.5 Poppins,sans-serif}"
+ ".cve img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 10px 22px rgba(0,0,0,.35);transform:rotate(-2deg)}"
+ ".cve .k{color:#e3a21a;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px}"
+ ".cve h3{font:800 clamp(20px,4.6vw,25px)/1.2 Poppins,sans-serif;margin:6px 0 10px;color:#f3e6c8}"
+ ".cve ul{list-style:none;padding:0;margin:0 0 14px;font-size:14px}.cve li{margin:0 0 6px;padding-left:16px;position:relative}.cve li:before{content:'';position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:#e3a21a}"
+ ".cve li b{color:#e3a21a}.cve .bt{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 10px}"
+ ".cve .pr{font:800 22px Poppins,sans-serif;color:#e3a21a;margin-right:4px}"
+ ".cve .bt a{display:inline-block;background:#e3a21a;color:#14301f;font-weight:800;text-decoration:none;border-radius:999px;padding:11px 18px}"
+ ".cve .bt a.alt{background:transparent;color:#f3e6c8;border:2px solid #e3a21a;padding:9px 16px}"
+ ".cve .tr{font-size:13px;color:#cfc3a5;margin:0}.cve .tr a{color:#e3a21a;font-weight:700}"
+ ".cve.g{grid-template-columns:1fr}.cve.g p{margin:0 0 14px}"
+ "@media(max-width:520px){.cve{grid-template-columns:84px 1fr;gap:14px;padding:18px}.cve.g{grid-template-columns:1fr}}</style>")
+
+def end_book(slug):
+    u = lambda dest, lang: f"{dest}?lang={lang}&amp;utm_source=site&amp;utm_medium=fin-histoire&amp;utm_campaign=livre&amp;utm_content={slug}"
+    if slug in BOOK:
+        h = ('<span data-l="fr">Cette chanson est dans notre livre… avec 29 autres histoires.</span>'
+             '<span data-l="en">This song is in our book… along with 29 other stories.</span>')
+    else:
+        h = ('<span data-l="fr">Tu as aimé cette histoire ? 30 autres t’attendent dans le livre.</span>'
+             '<span data-l="en">Enjoyed this story? 30 more are waiting in the book.</span>')
+    return ('<!--CVEND--><aside class="cve" aria-label="Le livre / The book">' + END_CSS +
+     f'<a href="{u("ebook.html","fr")}" data-l="fr"><img src="ebook-cover-fr.jpg" alt="Couverture du livre Tu connais la chanson. Pas l’histoire." width="700" height="991" loading="lazy"></a>'
+     f'<a href="{u("ebook.html","en")}" data-l="en"><img src="ebook-cover-en.jpg" alt="Cover of the book You know the song. Not the story." width="700" height="991" loading="lazy"></a>'
+     '<div><div class="k"><span data-l="fr">Le livre cheetah vinyl</span><span data-l="en">The cheetah vinyl book</span></div>'
+     f'<h3>{h}</h3><ul>'
+     '<li><b>Le Freak</b> · <span data-l="fr">refoulés au Studio 54, ils écrivent leur plus gros tube</span><span data-l="en">turned away at Studio 54, they wrote their biggest hit</span></li>'
+     '<li><b>September</b> · <span data-l="fr">le mot le plus célèbre du disco ne veut rien dire</span><span data-l="en">the most famous word in disco means nothing</span></li>'
+     '<li><b>Daddy Cool</b> · <span data-l="fr">une intro jouée avec un crayon sur les dents</span><span data-l="en">an intro played with a pencil against the teeth</span></li>'
+     '</ul><div class="bt"><span class="pr"><span data-l="fr">9,90 €</span><span data-l="en">€9.90</span></span>'
+     '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
+     '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
+     '<p class="tr"><span data-l="fr">🔒 Apple Pay · PayPal · carte · reçu par e-mail tout de suite · </span><span data-l="en">🔒 Apple Pay · PayPal · card · sent by email instantly · </span>'
+     f'<span data-l="fr"><a href="{u("extrait.html","fr")}">Lire le 1er chapitre gratuit →</a></span><span data-l="en"><a href="{u("extrait.html","en")}">Read chapter 1 free →</a></span></p></div>'
+     "<script>document.currentScript.parentNode.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"
+     "try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'clic-acheter-'+l+'-histoire-fin',title:'Clic Acheter (fin histoire)',event:true})}catch(e){}"
+     f"try{{if(window.gtag)gtag('event','clic_acheter',{{langue:l,page:'{slug}',position:'fin',transport_type:'beacon'}})}}catch(e){{}}}})}})</script>"
+     '</aside><!--/CVEND-->')
+
+def end_guide(slug, sec):
+    g = "africa100" if sec == "africa" else "reggae100"
+    fr = "100 albums africains à connaître" if sec == "africa" else "100 albums reggae à connaître"
+    en = "100 African albums you need to know" if sec == "africa" else "100 reggae albums you need to know"
+    pfr = ("Notre sélection, de 1950 à 1999 : un album par artiste, avec sa pochette, son année et son pays." if sec == "africa"
+           else "Notre sélection, du ska au dancehall : un album par artiste, avec sa pochette et son année.")
+    pen = ("Our pick, from 1950 to 1999: one album per artist, with its cover, year and country." if sec == "africa"
+           else "Our pick, from ska to dancehall: one album per artist, with its cover and year.")
+    return ('<!--CVEND--><aside class="cve g" aria-label="Guide offert / Free guide">' + END_CSS +
+     '<div><div class="k">🎁 <span data-l="fr">Guide offert</span><span data-l="en">Free guide</span></div>'
+     f'<h3><span data-l="fr">{fr}</span><span data-l="en">{en}</span></h3>'
+     f'<p><span data-l="fr">{pfr}</span><span data-l="en">{pen}</span></p>'
+     f'<div class="bt"><a href="{g}.html?utm_source=site&amp;utm_medium=fin-histoire&amp;utm_campaign={g}&amp;utm_content={slug}" data-guide="{g}"><span data-l="fr">Voir le guide gratuit →</span><span data-l="en">See the free guide →</span></a></div>'
+     '<!--CVMAIL--></div>'
+     "<script>document.currentScript.parentNode.querySelectorAll('[data-guide]').forEach(function(a){a.addEventListener('click',function(){"
+     f"try{{if(window.goatcounter&&goatcounter.count)goatcounter.count({{path:'clic-guide-{g}-fin',title:'Clic guide (fin histoire)',event:true}})}}catch(e){{}}}})}})</script>"
+     '</aside><!--/CVEND-->')
+
+def section(t):
+    m = re.search(r'<a class="back" href="[^"]*">([^<]*)', t)
+    b = (m.group(1) if m else "").lower()
+    return "africa" if "africa" in b else "reggae" if "reggae" in b else "vinyl"
+
 EXTRA = {"news.html", "partenariats.html", "404.html"}  # pages hors histoires qui reçoivent aussi le bloc livre
 
 GUIDES = {"africa100.html", "reggae100.html"}   # encart livre dès le 2e écran (en plus du bloc de fin)
@@ -121,11 +193,12 @@ for f in files:
     t = re.sub(r"<body([^>]*)>", lambda m: m.group(0) + NAV, t, count=1); stats["nav"] += 1
     if '<section id="recit">' in t:
         slug = f[:-5]
-        i = t.find('<section id="recit">'); end = t.find("</section>", i); k = i
-        for _ in range(2):  # après le 2e paragraphe du récit (avant la fin de lecture des pressés)
-            k = t.find("</p>", k + 1)
-        if 0 < k < end:
-            k += 4; t = t[:k] + mid(slug) + t[k:]; stats["mid"] = stats.get("mid", 0) + 1
+        t = re.sub(r"<!--CVEND-->.*?<!--/CVEND-->", "", t, flags=re.S)
+        i = t.find('<section id="recit">'); end = t.find("</section>", i)
+        box = end_book(slug) if section(t) == "vinyl" else end_guide(slug, section(t))
+        if 0 < i < end:
+            k = end - 6 if t[end-6:end] == "</div>" else end
+            t = t[:k] + box + t[k:]; stats["end"] = stats.get("end", 0) + 1
         t = re.sub(r"<!--CVBOOK--><aside class=\"cvbk\".*?</aside>", "", t, flags=re.S)
         if '<nav class="mbar"' in t:
             t = t.replace('<nav class="mbar"', shop(slug) + '\n<nav class="mbar"', 1)
