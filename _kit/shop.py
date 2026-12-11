@@ -154,8 +154,9 @@ def mail_form(g, slug):
      "<script>(function(){var w=document.currentScript.parentNode,f=w.querySelector('form'),ok=w.querySelector('.ok');"
      "f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button');b.disabled=true;"
      "try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'inscription-email-" + g + "',title:'Inscription e-mail (" + g + ")',event:true})}catch(x){}"
-     "fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;"
-     "f.style.display='none';ok.style.display='block';setTimeout(function(){location.href=f.getAttribute('data-guide-url')},2500)})"
+     "fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){return r.json()}).then(function(j){"
+     "if(j&&j.status==='success'){f.style.display='none';ok.style.display='block';setTimeout(function(){location.href=f.getAttribute('data-guide-url')},2500)}"
+     "else{b.disabled=false;var i=f.querySelector('input');i.setCustomValidity(document.documentElement.lang==='en'?'Please check your email address':'Vérifie ton adresse e-mail');i.reportValidity();i.oninput=function(){i.setCustomValidity('')}}})"
      ".catch(function(){f.submit()})})})()</script></div>")
 
 def end_guide(slug, sec):
