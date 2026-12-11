@@ -13,7 +13,7 @@ KIT_FORM = "10320023"
 def b(fr, en): return f'<span data-l="fr">{fr}</span><span data-l="en">{en}</span>'
 
 HEAD = ("<!--CVGATE--><script>(function(){try{var q=new URLSearchParams(location.search);"
- f"if(q.get('acces')==='{CODE}'){{localStorage.setItem('cv_guide','1');q.delete('acces');"
+ f"if(q.get('acces')==='{CODE}'){{localStorage.setItem('cv_guide','1');document.documentElement.classList.add('cvnew');q.delete('acces');"
  "history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash)}"
  "if(localStorage.getItem('cv_guide')==='1')document.documentElement.classList.add('cvok')}catch(e){}})()</script>"
  "<style>html:not(.cvok) .xread .xp:nth-of-type(n+" + str(FREE + 1) + "){display:none!important}"
@@ -24,7 +24,20 @@ HEAD = ("<!--CVGATE--><script>(function(){try{var q=new URLSearchParams(location
  ".cvgate form{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:520px;margin:0 auto}"
  ".cvgate input{flex:1 1 220px;min-width:0;font:500 16px Poppins,sans-serif;padding:12px 16px;border-radius:999px;border:2px solid #e3a21a;background:#f3e6c8;color:#14301f}"
  ".cvgate button{font:800 16px Poppins,sans-serif;background:#e3a21a;color:#14301f;border:0;border-radius:999px;padding:12px 20px;cursor:pointer}"
+ ".cvwel{display:none}html.cvnew .cvwel{display:block;position:fixed;z-index:9999;left:12px;right:12px;top:12px;max-width:560px;margin:0 auto;background:#1c4630;color:#f3e6c8;border:3px solid #e3a21a;border-radius:18px;padding:16px 44px 16px 18px;font:500 15px/1.45 Poppins,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.35);animation:cvin .45s ease-out}"
+ "@keyframes cvin{from{transform:translateY(-30px);opacity:0}to{transform:none;opacity:1}}"
+ ".cvwel b{display:block;font:800 19px/1.25 Poppins,sans-serif;color:#e3a21a;margin-bottom:4px}.cvwel a{color:#e3a21a;font-weight:700}"
+ ".cvwel button{position:absolute;top:8px;right:10px;background:none;border:0;color:#f3e6c8;font-size:24px;line-height:1;cursor:pointer}"
  ".cvgate small{display:block;margin-top:10px;font-size:12px;color:#cfc3a5}.cvgate .ok{display:none;font-weight:700;color:#e3a21a;margin-top:4px}</style><!--/CVGATE-->")
+
+def welcome(g, total):
+    return ('<!--CVGATE--><div class="cvwel" role="status"><button type="button" aria-label="Fermer / Close" onclick="this.parentNode.remove()">×</button>'
+     '<b>✅ ' + b("Inscription confirmée !", "Subscription confirmed!") + '</b>'
+     + b(f"Bienvenue. Les {total} pages du guide sont débloquées sur cet appareil. <a href=\"#guide-top\">Commencer la lecture</a>",
+         f"Welcome. All {total} pages of the guide are now unlocked on this device. <a href=\"#guide-top\">Start reading</a>")
+     + "<script>(function(){var w=document.currentScript.parentNode;if(!document.documentElement.classList.contains('cvnew'))return;"
+     f"try{{var c=function(){{if(window.goatcounter&&goatcounter.count)goatcounter.count({{path:'confirmation-email-{g}',title:'E-mail confirmé ({g})',event:true}})}};setTimeout(c,1500)}}catch(x){{}}"
+     "w.querySelector('a').onclick=function(){w.remove()}})()</script></div><!--/CVGATE-->")
 
 def gate_box(g, total):
     rest = total - FREE
@@ -56,5 +69,8 @@ for f, g in (("africa100.html", "africa100"), ("reggae100.html", "reggae100")):
     assert len(figs) > FREE, f
     k = figs[FREE - 1]
     t = t[:k] + gate_box(g, len(figs)) + t[k:]
+    first = re.search(r'<figure class="xp">', t).start()
+    t = t[:first] + '<!--CVGATE--><span id="guide-top"></span><!--/CVGATE-->' + t[first:]
+    t = re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + welcome(g, len(figs)), t, count=1)
     open(f, "w", encoding="utf-8").write(t)
     print(f, "pages:", len(figs), "gate after", FREE)

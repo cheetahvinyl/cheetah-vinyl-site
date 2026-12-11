@@ -41,8 +41,8 @@ for f in sorted(glob.glob(ROOT+"*.html")):
             img=re.search(r'<div class="cover"><img src="([^"]+)"',s)
             poster=f'<img src="{img.group(1)}" alt="">' if img else ''
             h1=re.search(r'<h1>(.*?)<br><em>(.*?)</em></h1>',s)
-            title=re.sub('<[^>]+>','',h1.group(1)) if h1 else ''
-            who=re.sub('<[^>]+>','',h1.group(2)) if h1 else ''
+            title=re.sub(r'<(?!/?span\b)[^>]+>','',h1.group(1)) if h1 else ''
+            who=re.sub(r'<(?!/?span\b)[^>]+>','',h1.group(2)) if h1 else ''
             net='TikTok' if kind=='tiktok' else 'Instagram'
             ma=re.match(r'https://www\.tiktok\.com/(@[^/]+)/',w.group(1))
             acc=ma.group(1) if ma else ('@cheetah_vinyl_africa' if 'africa-' in f else '@cheetah_vinyl')
