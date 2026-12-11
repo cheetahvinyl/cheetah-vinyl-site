@@ -137,6 +137,27 @@ def end_book(slug):
      f"try{{if(window.gtag)gtag('event','clic_acheter',{{langue:l,page:'{slug}',position:'fin',transport_type:'beacon'}})}}catch(e){{}}}})}})</script>"
      '</aside><!--/CVEND-->')
 
+
+KIT_FORM = "10320023"
+MAIL_CSS = ("<style>.cvmail{margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(243,230,200,.2)}.cvmail p{margin:0 0 10px;font-size:14px}"
+ ".cvmail form{display:flex;flex-wrap:wrap;gap:8px}.cvmail input{flex:1 1 200px;min-width:0;font:500 16px Poppins,sans-serif;padding:11px 14px;border-radius:999px;border:2px solid #e3a21a;background:#f3e6c8;color:#14301f}"
+ ".cvmail button{font:800 15px Poppins,sans-serif;background:#e3a21a;color:#14301f;border:0;border-radius:999px;padding:11px 18px;cursor:pointer}"
+ ".cvmail small{display:block;margin-top:8px;font-size:12px;color:#cfc3a5}.cvmail .ok{display:none;font-weight:700;color:#e3a21a}</style>")
+def mail_form(g, slug):
+    return ('<div class="cvmail">' + MAIL_CSS +
+     '<p><span data-l="fr">✉️ Ou reçois-le par e-mail, avec une nouvelle histoire chaque semaine :</span><span data-l="en">✉️ Or get it by email, with a new story every week:</span></p>'
+     f'<form action="https://app.kit.com/forms/{KIT_FORM}/subscriptions" method="post" data-guide-url="{g}.html?utm_source=kit&amp;utm_medium=form&amp;utm_campaign={g}">'
+     '<input type="email" name="email_address" required autocomplete="email" placeholder="ton@email.com" aria-label="E-mail">'
+     '<button type="submit"><span data-l="fr">Je le veux</span><span data-l="en">Send it to me</span></button></form>'
+     '<p class="ok"><span data-l="fr">Merci ! Vérifie ta boîte mail pour confirmer ton inscription. On t’emmène au guide…</span><span data-l="en">Thanks! Check your inbox to confirm. Taking you to the guide…</span></p>'
+     '<small><span data-l="fr">Pas de spam. Désinscription en un clic.</span><span data-l="en">No spam. Unsubscribe in one click.</span></small>'
+     "<script>(function(){var w=document.currentScript.parentNode,f=w.querySelector('form'),ok=w.querySelector('.ok');"
+     "f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button');b.disabled=true;"
+     "try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'inscription-email-" + g + "',title:'Inscription e-mail (" + g + ")',event:true})}catch(x){}"
+     "fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;"
+     "f.style.display='none';ok.style.display='block';setTimeout(function(){location.href=f.getAttribute('data-guide-url')},2500)})"
+     ".catch(function(){f.submit()})})})()</script></div>")
+
 def end_guide(slug, sec):
     g = "africa100" if sec == "africa" else "reggae100"
     fr = "100 albums africains à connaître" if sec == "africa" else "100 albums reggae à connaître"
@@ -150,7 +171,7 @@ def end_guide(slug, sec):
      f'<h3><span data-l="fr">{fr}</span><span data-l="en">{en}</span></h3>'
      f'<p><span data-l="fr">{pfr}</span><span data-l="en">{pen}</span></p>'
      f'<div class="bt"><a href="{g}.html?utm_source=site&amp;utm_medium=fin-histoire&amp;utm_campaign={g}&amp;utm_content={slug}" data-guide="{g}"><span data-l="fr">Voir le guide gratuit →</span><span data-l="en">See the free guide →</span></a></div>'
-     '<!--CVMAIL--></div>'
+     + mail_form(g, slug) + '</div>'
      "<script>document.currentScript.parentNode.querySelectorAll('[data-guide]').forEach(function(a){a.addEventListener('click',function(){"
      f"try{{if(window.goatcounter&&goatcounter.count)goatcounter.count({{path:'clic-guide-{g}-fin',title:'Clic guide (fin histoire)',event:true}})}}catch(e){{}}}})}})</script>"
      '</aside><!--/CVEND-->')
