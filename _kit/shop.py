@@ -145,17 +145,17 @@ MAIL_CSS = ("<style>.cvmail{margin:16px 0 0;padding-top:14px;border-top:1px soli
  ".cvmail small{display:block;margin-top:8px;font-size:12px;color:#cfc3a5}.cvmail .ok{display:none;font-weight:700;color:#e3a21a}</style>")
 def mail_form(g, slug):
     return ('<div class="cvmail">' + MAIL_CSS +
-     '<p><span data-l="fr">✉️ Ou reçois-le par e-mail, avec une nouvelle histoire chaque semaine :</span><span data-l="en">✉️ Or get it by email, with a new story every week:</span></p>'
+     '<p><span data-l="fr">✉️ Reçois le guide complet par e-mail, avec une nouvelle histoire chaque semaine :</span><span data-l="en">✉️ Get the full guide by email, with a new story every week:</span></p>'
      f'<form action="https://app.kit.com/forms/{KIT_FORM}/subscriptions" method="post" data-guide-url="{g}.html?utm_source=kit&amp;utm_medium=form&amp;utm_campaign={g}">'
-     '<input type="email" name="email_address" required autocomplete="email" placeholder="ton@email.com" aria-label="E-mail">'
+     '<input type="email" name="email_address" required autocomplete="email" placeholder="email@exemple.com" aria-label="E-mail">'
      '<button type="submit"><span data-l="fr">Je le veux</span><span data-l="en">Send it to me</span></button></form>'
-     '<p class="ok"><span data-l="fr">Merci ! Vérifie ta boîte mail pour confirmer ton inscription. On t’emmène au guide…</span><span data-l="en">Thanks! Check your inbox to confirm. Taking you to the guide…</span></p>'
+     '<p class="ok"><span data-l="fr">C’est envoyé ! Ouvre l’e-mail de cheetah vinyl et clique sur le bouton pour débloquer le guide. (Pense aux spams.)</span><span data-l="en">Sent! Open the email from cheetah vinyl and tap the button to unlock the guide. (Check your spam folder too.)</span></p>'
      '<small><span data-l="fr">Pas de spam. Désinscription en un clic.</span><span data-l="en">No spam. Unsubscribe in one click.</span></small>'
      "<script>(function(){var w=document.currentScript.parentNode,f=w.querySelector('form'),ok=w.querySelector('.ok');"
      "f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button');b.disabled=true;"
      "try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'inscription-email-" + g + "',title:'Inscription e-mail (" + g + ")',event:true})}catch(x){}"
      "fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){return r.json()}).then(function(j){"
-     "if(j&&j.status==='success'){f.style.display='none';ok.style.display='block';setTimeout(function(){location.href=f.getAttribute('data-guide-url')},2500)}"
+     "if(j&&j.status==='success'){f.style.display='none';ok.style.display='block'}"
      "else{b.disabled=false;var i=f.querySelector('input');i.setCustomValidity(document.documentElement.lang==='en'?'Please check your email address':'Vérifie ton adresse e-mail');i.reportValidity();i.oninput=function(){i.setCustomValidity('')}}})"
      ".catch(function(){f.submit()})})})()</script></div>")
 
@@ -171,7 +171,7 @@ def end_guide(slug, sec):
      '<div><div class="k">🎁 <span data-l="fr">Guide offert</span><span data-l="en">Free guide</span></div>'
      f'<h3><span data-l="fr">{fr}</span><span data-l="en">{en}</span></h3>'
      f'<p><span data-l="fr">{pfr}</span><span data-l="en">{pen}</span></p>'
-     f'<div class="bt"><a href="{g}.html?utm_source=site&amp;utm_medium=fin-histoire&amp;utm_campaign={g}&amp;utm_content={slug}" data-guide="{g}"><span data-l="fr">Voir le guide gratuit →</span><span data-l="en">See the free guide →</span></a></div>'
+     f'<div class="bt"><a href="{g}.html?utm_source=site&amp;utm_medium=fin-histoire&amp;utm_campaign={g}&amp;utm_content={slug}" data-guide="{g}"><span data-l="fr">Feuilleter le début du guide →</span><span data-l="en">Preview the guide →</span></a></div>'
      + mail_form(g, slug) + '</div>'
      "<script>document.currentScript.parentNode.querySelectorAll('[data-guide]').forEach(function(a){a.addEventListener('click',function(){"
      f"try{{if(window.goatcounter&&goatcounter.count)goatcounter.count({{path:'clic-guide-{g}-fin',title:'Clic guide (fin histoire)',event:true}})}}catch(e){{}}}})}})</script>"
