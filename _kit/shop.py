@@ -51,7 +51,7 @@ def shop(slug):
      '<p class="sp"><span data-l="fr">Par cheetah vinyl · plus de 49 000 abonnés sur TikTok, Facebook et Instagram</span><span data-l="en">By cheetah vinyl · 49,000+ followers on TikTok, Facebook and Instagram</span></p>'
      '<span class="pr"><span data-l="fr">9,99 €</span><span data-l="en">€9.99</span></span>'
      '<div class="bt"><a class="buy" href="https://cheetah-vinyl.systeme.io/livre-commande" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
-     '<a class="buy alt" href="https://cheetah-vinyl.systeme.io/book-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
+     '<a class="buy alt" href="https://cheetah-vinyl.systeme.io/book-eur-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
      '<p class="rs"><span data-l="fr">🔒 Paiement sécurisé · Lisible sur téléphone · reçu par e-mail juste après l’achat</span><span data-l="en">🔒 Secure payment · Readable on your phone · arrives by email right after purchase</span></p>'
      f'<span data-l="fr"><a class="fr" href="{u("extrait.html","fr")}">📖 Lire le premier chapitre gratuit →</a></span>'
      f'<span data-l="en"><a class="fr" href="{u("extrait.html","en")}">📖 Read the first chapter free →</a></span>'
@@ -82,7 +82,7 @@ def mid(slug):
      '<span class="t">📖 <b><span data-l="fr">Le livre</span><span data-l="en">The book</span></b> · '
      '<span data-l="fr">L’histoire derrière 30 tubes soul, funk &amp; disco · Reçu par e-mail tout de suite · 9,99 €</span><span data-l="en">The story behind 30 soul, funk &amp; disco hits · Sent by email instantly · €9.99</span></span>'
      '<a href="https://cheetah-vinyl.systeme.io/livre-commande" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
-     '<a class="alt" href="https://cheetah-vinyl.systeme.io/book-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a>'
+     '<a class="alt" href="https://cheetah-vinyl.systeme.io/book-eur-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a>'
      "<script>document.currentScript.parentNode.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"
      "try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'clic-acheter-'+l+'-histoire-milieu',title:'Clic Acheter (milieu histoire)',event:true})}catch(e){}"
      f"try{{if(window.gtag)gtag('event','clic_acheter',{{langue:l,page:'{slug}',position:'milieu',transport_type:'beacon'}})}}catch(e){{}}}})}})</script>"
@@ -129,7 +129,7 @@ def end_book(slug):
      '<li><b>Daddy Cool</b> · <span data-l="fr">une intro jouée avec un crayon sur les dents</span><span data-l="en">an intro played with a pencil against the teeth</span></li>'
      '</ul><div class="bt"><span class="pr"><span data-l="fr">9,99 €</span><span data-l="en">€9.99</span></span>'
      '<a href="https://cheetah-vinyl.systeme.io/livre-commande" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
-     '<a class="alt" href="https://cheetah-vinyl.systeme.io/book-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
+     '<a class="alt" href="https://cheetah-vinyl.systeme.io/book-eur-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
      '<p class="tr"><span data-l="fr">🔒 Apple Pay · PayPal · carte · reçu par e-mail tout de suite · </span><span data-l="en">🔒 Apple Pay · PayPal · card · sent by email instantly · </span>'
      f'<span data-l="fr"><a href="{u("extrait.html","fr")}">Lire le 1er chapitre gratuit →</a></span><span data-l="en"><a href="{u("extrait.html","en")}">Read chapter 1 free →</a></span></p></div>'
      "<script>document.currentScript.parentNode.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"
@@ -190,7 +190,7 @@ EBQ = ('<!--CVEBQ--><div class="ebq"><style>.ebq{display:none;align-items:center
  '.ebq a.alt{background:transparent;color:#f3e6c8;border:2px solid #e3a21a;padding:8px 14px}@media(max-width:759px){.ebq{display:flex}}</style>'
  '<b><span data-l="fr">9,99 €</span><span data-l="en">€9.99</span></b>'
  '<a href="https://cheetah-vinyl.systeme.io/livre-commande" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
- '<a class="alt" href="https://cheetah-vinyl.systeme.io/book-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div><!--/CVEBQ-->')
+ '<a class="alt" href="https://cheetah-vinyl.systeme.io/book-eur-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div><!--/CVEBQ-->')
 
 MBAR_OLD = '<a href="news.html">News</a>'
 MBAR_NEW = '<a href="/ebook.html?utm_source=site&amp;utm_medium=mbar&amp;utm_campaign=livre">📖 <span data-l="fr">Livre</span><span data-l="en">Book</span></a>'
