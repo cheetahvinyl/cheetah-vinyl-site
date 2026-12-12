@@ -30,10 +30,37 @@
   window.cvZone=zone;
   var Z=ZONES[zone], D=ZONES.EU;
   var lienFr=Z.fr||D.fr, lienEn=Z.en||D.en;
-  // Mesure : zone du visiteur au clic sur un bouton d'achat (GoatCounter).
-  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="systeme.io/livre"],a[href*="systeme.io/book"],a[href*="-commande"],a[href*="-order"]');
-    if(a){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'achat-zone-'+zone,title:'Clic achat zone '+zone,event:true});}catch(err){}}},true);
-  if(zone==='EU')return; // le HTML est déjà en EUR
+  // ---- Provenance (attribution) ----
+  // On garde la 1re source externe de la visite : utm des liens courts, sinon le site d'où vient le visiteur, sinon « direct ».
+  // sessionStorage pour la visite (aucun identifiant, rien de personnel) ; localStorage 30 jours seulement si le visiteur a accepté la mesure d'audience.
+  var SK='cv_src',src=null,P=new URLSearchParams(location.search);
+  function ok(){try{return localStorage.getItem('cv_consent')==='granted'}catch(e){return false}}
+  try{src=JSON.parse(sessionStorage.getItem(SK)||'null')}catch(e){}
+  if(!src&&ok()){try{var t=JSON.parse(localStorage.getItem(SK)||'null');if(t&&Date.now()-t.t<2592e6)src=t}catch(e){}}
+  var us=P.get('utm_source');
+  if(us&&us!=='site'){src={s:us,m:P.get('utm_medium')||'',c:P.get('utm_campaign')||'',p:location.pathname,t:Date.now()}}
+  else if(!src){var r='';try{r=document.referrer?new URL(document.referrer).hostname.replace(/^www\./,''):''}catch(e){}
+    src={s:(r&&r.indexOf('cheetahvinyl.com')<0)?r:'direct',m:r?'referral':'none',c:'',p:location.pathname,t:Date.now()}}
+  try{sessionStorage.setItem(SK,JSON.stringify(src))}catch(e){}
+  if(ok()){try{localStorage.setItem(SK,JSON.stringify(src))}catch(e){}}
+  window.cvSrc=src;
+  function lang(){return (document.documentElement.lang||'fr').slice(0,2)}
+  function pos(a){return a.getAttribute('data-pos')||(a.closest('.mbar')?'mbar':a.closest('header,.hero')?'hero':a.closest('#xend,.xend,footer')?'end':'body')}
+  function entry(){return (src.p||'/').replace(/^\/|\.html$|\/$/g,'').replace(/\//g,'-')||'accueil'}
+  function tag(a){ // ajoute la provenance au lien vers le bon de commande systeme.io
+    var h=a.getAttribute('href')||'';if(h.indexOf('cheetah-vinyl.systeme.io')<0)return;
+    var u;try{u=new URL(h)}catch(e){return}
+    u.searchParams.set('utm_source',src.s);u.searchParams.set('utm_medium',src.m||'none');
+    if(src.c)u.searchParams.set('utm_campaign',src.c);
+    u.searchParams.set('utm_content',entry()+'_'+lang());u.searchParams.set('utm_term',pos(a));
+    a.setAttribute('href',u.toString());
+  }
+  // Mesure : zone, source et emplacement du clic d'achat (GoatCounter, sans cookie).
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="cheetah-vinyl.systeme.io"]');
+    if(!a)return;tag(a);
+    try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'achat-'+zone+'-'+src.s+'-'+pos(a),title:'Clic achat '+zone+' · '+src.s+' · '+pos(a),event:true});}catch(err){}},true);
+  function tagAll(){document.querySelectorAll('a[href*="cheetah-vinyl.systeme.io"]').forEach(tag)}
+  if(zone==='EU'){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tagAll);else tagAll();return;} // le HTML est déjà en EUR
   var RE_FR=/(livre|livre-ch|livre-us)-commande(?=$|[?#])/, RE_EN=/(book|book-eur|book-ch)-order(?=$|[?#])/;
   function run(){
     document.querySelectorAll('a[href*="-commande"],a[href*="-order"]').forEach(function(a){
@@ -47,5 +74,6 @@
     while((n=w.nextNode())){var t=n.nodeValue;if(t.indexOf('9,99')<0&&t.indexOf('9.99')<0)continue;
       n.nodeValue=t.replace(/9,99(\s|&nbsp;| )?(€|\$|CHF)/g,Z.prixFr).replace(/(€|\$|CHF\s?)9\.99/g,Z.prixEn);}
   }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+  function all(){run();tagAll()}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
 })();
