@@ -260,6 +260,8 @@ html:not([lang="en"]) [data-l="fr"],html[lang="en"] [data-l="en"]{display:revert
  var root=document.documentElement;
  function set(l){root.lang=l;document.getElementById('b-fr').setAttribute('aria-pressed',l==='fr');document.getElementById('b-en').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('cv-lang',l)}catch(e){}}
  var saved=null;try{saved=localStorage.getItem('cv-lang')}catch(e){}
+ var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+ if(q==='fr'||q==='en')saved=q;
  set(saved||((navigator.language||'fr').slice(0,2)==='fr'?'fr':'en'));
  document.getElementById('b-fr').onclick=function(){set('fr')};document.getElementById('b-en').onclick=function(){set('en')};
 })();
