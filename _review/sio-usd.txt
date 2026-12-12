@@ -1,0 +1,86 @@
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+.cvx{--g:#14301f;--g2:#1c4630;--c:#f3e6c8;--o:#e3a21a;--r:#c4502a;font:400 17px/1.6 Poppins,system-ui,sans-serif;color:var(--c);background:var(--g);margin:0;padding:0}
+.cvx *{box-sizing:border-box}.cvx a{color:inherit}
+.cvx .w{max-width:1080px;margin:0 auto;padding:0 20px}
+.cvx .top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+.cvx .top span{color:var(--o)}
+.cvx .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:30px 0 60px}
+.cvx .k{color:var(--o);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+.cvx h1{font:400 clamp(40px,6vw,66px)/1.02 "DM Serif Display",Georgia,serif;margin:.25em 0 .35em;color:var(--c)}
+.cvx h1 em{color:var(--o);font-style:normal}
+.cvx .lede{font-size:19px;opacity:.92;max-width:34ch}
+.cvx .btn{display:inline-block;background:var(--o);color:var(--g);font:800 18px Poppins,sans-serif;text-decoration:none;border-radius:999px;padding:16px 30px;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.cvx .btn2{display:inline-block;border:2px solid var(--o);color:var(--c);font:700 16px Poppins,sans-serif;text-decoration:none;border-radius:999px;padding:13px 22px}
+.cvx .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:24px 0 10px}
+.cvx .price{font:800 30px Poppins,sans-serif;color:var(--o)}
+.cvx .small{font-size:13px;opacity:.75}
+.cvx .cover{position:relative;text-align:center}
+.cvx .cover img{width:min(360px,80%);border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.5);transform:rotate(-3deg)}
+.cvx .badge{position:absolute;top:8%;right:6%;background:var(--r);color:var(--c);font:800 15px/1.1 Poppins,sans-serif;border:3px solid var(--c);border-radius:50%;width:104px;height:104px;display:grid;place-items:center;transform:rotate(10deg);text-align:center}
+.cvx .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 0 50px}
+.cvx .fact{background:rgba(243,230,200,.07);border:1px solid rgba(243,230,200,.2);border-radius:16px;padding:18px;text-align:center}
+.cvx .fact b{display:block;font:400 38px "DM Serif Display",serif;color:var(--o)}
+.cvx section{padding:56px 0}
+.cvx .cream{background:var(--c);color:var(--g)}
+.cvx h2{font:400 clamp(30px,4.4vw,44px)/1.1 "DM Serif Display",Georgia,serif;margin:0 0 18px}
+.cvx .cream h2{color:var(--g)}
+.cvx .story{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cvx .st{background:#fff8ea;border-left:6px solid var(--o);border-radius:12px;padding:18px 20px}
+.cvx .st b{display:block;font-size:18px}.cvx .st i{font-style:normal;color:var(--r);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.cvx .three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cvx .three img{width:100%;border-radius:14px;display:block;margin-bottom:12px}
+.cvx .pages{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px}
+.cvx .pages img{height:360px;border-radius:8px;box-shadow:0 12px 26px rgba(0,0,0,.3)}
+.cvx .list{columns:2;font-size:15px;padding-left:18px}.cvx .list li{margin:0 0 6px}
+.cvx details{border-bottom:1px solid rgba(20,48,31,.2);padding:14px 0}.cvx summary{font-weight:700;cursor:pointer}
+.cvx .final{text-align:center;padding:70px 0}
+.cvx .final h2{color:var(--c)}
+@media(max-width:780px){.cvx .hero{grid-template-columns:1fr;gap:20px;padding-top:10px}.cvx .cover{order:-1}.cvx .facts{grid-template-columns:repeat(2,1fr)}.cvx .story,.cvx .three{grid-template-columns:1fr}.cvx .list{columns:1}.cvx .pages img{height:300px}.cvx .badge{width:84px;height:84px;font-size:13px}}
+</style>
+<div class="cvx">
+<div class="w"><div class="top">cheetah vinyl <span>One record, one story</span></div>
+<div class="hero"><div>
+<div class="k">The book · 1976–1989</div>
+<h1>You know the song.<br><em>Not the story.</em></h1>
+<p class="lede">30 funk, soul and disco hits. 30 true stories behind the records that made you dance.</p>
+<div class="cta"><a class="btn" href="#BUY">Get the book · $9.99</a><a class="btn2" href="https://cheetahvinyl.com/extrait.html?lang=en">Read a free chapter</a></div>
+<p class="small">Secure payment · sent by email right after purchase · read it on your phone, tablet or computer</p>
+</div>
+<div class="cover"><img src="https://cheetahvinyl.com/ebook-cover-en.jpg" alt="Cover of the book You know the song. Not the story."><div class="badge">30<br>hits</div></div></div>
+<div class="facts"><div class="fact"><b>30</b>iconic songs</div><div class="fact"><b>106</b>illustrated pages</div><div class="fact"><b>1</b>Spotify playlist</div><div class="fact"><b>1</b>music quiz included</div></div>
+</div>
+<section class="cream"><div class="w">
+<div class="k" style="color:#c4502a">What you’ll discover</div>
+<h2>The secrets behind the hits</h2>
+<div class="story">
+<div class="st"><i>Chic · 1978</i><b>Le Freak</b>Turned away at Studio 54 on New Year’s Eve, they went home furious… and wrote their biggest hit.</div>
+<div class="st"><i>Mtume · 1983</i><b>Juicy Fruit</b>A beat finished alone around 2 a.m. on a drum machine. Eight weeks at No. 1 R&amp;B.</div>
+<div class="st"><i>Earth, Wind &amp; Fire · 1978</i><b>September</b>The most famous word in disco means nothing. The lyricist wanted to change it.</div>
+<div class="st"><i>Boney M. · 1976</i><b>Daddy Cool</b>A flop at first, one TV spot, and an intro played… with a pencil against the teeth.</div>
+</div></div></section>
+<section><div class="w">
+<h2>Much more than a book</h2>
+<div class="three">
+<div><img src="https://cheetahvinyl.com/ebook-plus-lire-en.jpg" alt=""><b>Read</b><br>The stories, the artists and the secrets behind 30 legendary songs.</div>
+<div><img src="https://cheetahvinyl.com/ebook-plus-ecouter-en.jpg" alt=""><b>Listen</b><br>The Spotify playlist: all 30 tracks in book order, one tap away.</div>
+<div><img src="https://cheetahvinyl.com/ebook-plus-partager-en.jpg" alt=""><b>Share</b><br>The music quiz: 30 questions with the answers, to play with family or friends.</div>
+</div></div></section>
+<section class="cream"><div class="w">
+<h2>Flip through a few pages</h2>
+<div class="pages"><img src="https://cheetahvinyl.com/ebook-page-en-1.jpg" alt="Book page"><img src="https://cheetahvinyl.com/ebook-page-en-2.jpg" alt="Book page"><img src="https://cheetahvinyl.com/ebook-page-en-3.jpg" alt="Book page"><img src="https://cheetahvinyl.com/ebook-page-en-4.jpg" alt="Book page"></div>
+<h2 style="margin-top:40px">The 30 hits in the book</h2>
+<ul class="list"><li>Daddy Cool · Boney M.</li><li>Best of My Love · The Emotions</li><li>Boogie Oogie Oogie · A Taste of Honey</li><li>Le Freak · Chic</li><li>Got to Be Real · Cheryl Lynn</li><li>I Will Survive · Gloria Gaynor</li><li>September · Earth, Wind &amp; Fire</li><li>Blame It on the Boogie · The Jacksons</li><li>And the Beat Goes On · The Whispers</li><li>Rapper’s Delight · The Sugarhill Gang</li><li>Born to Be Alive · Patrick Hernandez</li><li>Ladies’ Night · Kool &amp; the Gang</li><li>Ring My Bell · Anita Ward</li><li>Give Me the Night · George Benson</li><li>Stomp! · The Brothers Johnson</li><li>Don’t Stop the Music · Yarbrough &amp; Peoples</li><li>Going Back to My Roots · Odyssey</li><li>Just an Illusion · Imagination</li><li>Forget Me Nots · Patrice Rushen</li><li>Act Like You Know · Fat Larry’s Band</li><li>Last Night a D.J. Saved My Life · Indeep</li><li>A Night to Remember · Shalamar</li><li>Get Down Saturday Night · Oliver Cheatham</li><li>Juicy Fruit · Mtume</li><li>Street Dance · Break Machine</li><li>Ain’t Nobody · Rufus &amp; Chaka Khan</li><li>Saturday Love · Cherrelle &amp; Alexander O’Neal</li><li>Roses Are Red · The Mac Band</li><li>Teardrops · Womack &amp; Womack</li><li>Pump Up the Jam · Technotronic</li></ul>
+<h2 style="margin-top:40px">FAQ</h2>
+<details><summary>How do I get the book?</summary><p>Right after payment, you receive a download link by email.</p></details>
+<details><summary>Can I read it on my phone?</summary><p>Yes: phone, tablet or computer. You can print it too.</p></details>
+<details><summary>Is there a French edition?</summary><p>Yes, there is a French edition with the same content.</p></details>
+<details><summary>Where do the stories come from?</summary><p>Every story is fact-checked, and the sources are listed at the end of the book.</p></details>
+</div></section>
+<div class="final"><div class="w">
+<h2>Put the record on. Turn it up.</h2>
+<p>And discover what nobody ever told you.</p>
+<div class="cta" style="justify-content:center"><span class="price">$9.99</span><a class="btn" href="#BUY">Get the book</a></div>
+<p class="small">cheetah vinyl · cheetahvinyl.com</p>
+</div></div>
+</div>
