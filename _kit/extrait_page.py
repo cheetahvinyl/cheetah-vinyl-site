@@ -63,7 +63,7 @@ html = f"""{head}{CSS}
 <section class="xend" id="xend">
 <h2>{b("Tu veux lire les 29 autres histoires ?","Want to read the other 29 stories?")}</h2>
 <p>{b("Le livre complet : 30 tubes, 108 pages, le blind test avec ses réponses et la playlist Spotify.","The full book: 30 hits, 106 pages, the music quiz with answers and the Spotify playlist.")}</p>
-<div class="ebprice">{b("9,90 €","€9.90")}</div>
+<div class="ebprice">{b("9,99 €","€9.99")}</div>
 {btn}
 <a class="xmore" href="ebook.html">{b("Tout savoir sur le livre →","Everything about the book →")}</a>
 </section>

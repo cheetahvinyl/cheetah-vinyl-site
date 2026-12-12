@@ -12,7 +12,7 @@ NAV_CSS = ("<style>.cvs-top{display:flex;align-items:center;gap:6px;overflow-x:a
  ".cvs-top .b{background:#e3a21a;color:#14301f;font-weight:800}.cvs-top .b:hover{background:#f0b43a}</style>")
 NAV = ('<!--CVSNAV--><nav class="cvs-top" aria-label="Rayons / Sections">' + NAV_CSS +
  '<a class="h" href="/">cheetah vinyl</a>'
- '<a class="b" href="/ebook.html?utm_source=site&amp;utm_medium=nav&amp;utm_campaign=livre">📖 <span data-l="fr">Le livre · 9,90 €</span><span data-l="en">The book · €9.90</span></a>'
+ '<a class="b" href="/ebook.html?utm_source=site&amp;utm_medium=nav&amp;utm_campaign=livre">📖 <span data-l="fr">Le livre · 9,99 €</span><span data-l="en">The book · €9.99</span></a>'
  '<a href="/#histoires"><span data-l="fr">Histoires</span><span data-l="en">Stories</span></a>'
  '<a href="/#africa">Africa</a><a href="/#reggae">Reggae</a>'
  '<a href="/#guides">🎁 <span data-l="fr">Guides offerts</span><span data-l="en">Free guides</span></a>'
@@ -49,9 +49,9 @@ def shop(slug):
      '<h2><span data-l="fr">Tu connais la chanson. Pas l’histoire.</span><span data-l="en">You know the song. Not the story.</span></h2>'
      '<p><span data-l="fr">30 chansons cultes de la soul, du funk et du disco racontées de l’intérieur, avec une playlist Spotify et un blind test.</span><span data-l="en">30 iconic soul, funk and disco songs told from the inside, with a Spotify playlist and a music quiz.</span></p>'
      '<p class="sp"><span data-l="fr">Par cheetah vinyl · plus de 49 000 abonnés sur TikTok, Facebook et Instagram</span><span data-l="en">By cheetah vinyl · 49,000+ followers on TikTok, Facebook and Instagram</span></p>'
-     '<span class="pr"><span data-l="fr">9,90 €</span><span data-l="en">€9.90</span></span>'
-     '<div class="bt"><a class="buy" href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
-     '<a class="buy alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
+     '<span class="pr"><span data-l="fr">9,99 €</span><span data-l="en">€9.99</span></span>'
+     '<div class="bt"><a class="buy" href="https://cheetah-vinyl.systeme.io/livre-commande" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
+     '<a class="buy alt" href="https://cheetah-vinyl.systeme.io/book-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
      '<p class="rs"><span data-l="fr">🔒 Paiement sécurisé · Lisible sur téléphone · reçu par e-mail juste après l’achat</span><span data-l="en">🔒 Secure payment · Readable on your phone · arrives by email right after purchase</span></p>'
      f'<span data-l="fr"><a class="fr" href="{u("extrait.html","fr")}">📖 Lire le premier chapitre gratuit →</a></span>'
      f'<span data-l="en"><a class="fr" href="{u("extrait.html","en")}">📖 Read the first chapter free →</a></span>'
@@ -80,9 +80,9 @@ MID_CSS = ("<style>.cvm{display:flex;flex-wrap:wrap;align-items:center;gap:10px 
 def mid(slug):
     return ('<!--CVMID--><aside class="cvm" aria-label="Le livre / The book">' + MID_CSS +
      '<span class="t">📖 <b><span data-l="fr">Le livre</span><span data-l="en">The book</span></b> · '
-     '<span data-l="fr">L’histoire derrière 30 tubes soul, funk &amp; disco · Reçu par e-mail tout de suite · 9,90 €</span><span data-l="en">The story behind 30 soul, funk &amp; disco hits · Sent by email instantly · €9.90</span></span>'
-     '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
-     '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a>'
+     '<span data-l="fr">L’histoire derrière 30 tubes soul, funk &amp; disco · Reçu par e-mail tout de suite · 9,99 €</span><span data-l="en">The story behind 30 soul, funk &amp; disco hits · Sent by email instantly · €9.99</span></span>'
+     '<a href="https://cheetah-vinyl.systeme.io/livre-commande" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
+     '<a class="alt" href="https://cheetah-vinyl.systeme.io/book-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a>'
      "<script>document.currentScript.parentNode.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"
      "try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'clic-acheter-'+l+'-histoire-milieu',title:'Clic Acheter (milieu histoire)',event:true})}catch(e){}"
      f"try{{if(window.gtag)gtag('event','clic_acheter',{{langue:l,page:'{slug}',position:'milieu',transport_type:'beacon'}})}}catch(e){{}}}})}})</script>"
@@ -127,9 +127,9 @@ def end_book(slug):
      '<li><b>Le Freak</b> · <span data-l="fr">refoulés au Studio 54, ils écrivent leur plus gros tube</span><span data-l="en">turned away at Studio 54, they wrote their biggest hit</span></li>'
      '<li><b>September</b> · <span data-l="fr">le mot le plus célèbre du disco ne veut rien dire</span><span data-l="en">the most famous word in disco means nothing</span></li>'
      '<li><b>Daddy Cool</b> · <span data-l="fr">une intro jouée avec un crayon sur les dents</span><span data-l="en">an intro played with a pencil against the teeth</span></li>'
-     '</ul><div class="bt"><span class="pr"><span data-l="fr">9,90 €</span><span data-l="en">€9.90</span></span>'
-     '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
-     '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
+     '</ul><div class="bt"><span class="pr"><span data-l="fr">9,99 €</span><span data-l="en">€9.99</span></span>'
+     '<a href="https://cheetah-vinyl.systeme.io/livre-commande" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
+     '<a class="alt" href="https://cheetah-vinyl.systeme.io/book-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
      '<p class="tr"><span data-l="fr">🔒 Apple Pay · PayPal · carte · reçu par e-mail tout de suite · </span><span data-l="en">🔒 Apple Pay · PayPal · card · sent by email instantly · </span>'
      f'<span data-l="fr"><a href="{u("extrait.html","fr")}">Lire le 1er chapitre gratuit →</a></span><span data-l="en"><a href="{u("extrait.html","en")}">Read chapter 1 free →</a></span></p></div>'
      "<script>document.currentScript.parentNode.querySelectorAll('[data-buy]').forEach(function(a){a.addEventListener('click',function(){var l=a.getAttribute('data-buy');"
@@ -188,9 +188,9 @@ GUIDES = {"africa100.html", "reggae100.html"}   # encart livre dès le 2e écran
 EBQ = ('<!--CVEBQ--><div class="ebq"><style>.ebq{display:none;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:14px 0 6px}'
  '.ebq b{font:800 26px Poppins,sans-serif;color:#e3a21a;margin-right:4px}.ebq a{display:inline-block;background:#e3a21a;color:#14301f;font:800 15px Poppins,sans-serif;text-decoration:none;border-radius:999px;padding:10px 16px}'
  '.ebq a.alt{background:transparent;color:#f3e6c8;border:2px solid #e3a21a;padding:8px 14px}@media(max-width:759px){.ebq{display:flex}}</style>'
- '<b><span data-l="fr">9,90 €</span><span data-l="en">€9.90</span></b>'
- '<a href="https://payhip.com/b/NVsY0" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
- '<a class="alt" href="https://payhip.com/b/5riD7" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div><!--/CVEBQ-->')
+ '<b><span data-l="fr">9,99 €</span><span data-l="en">€9.99</span></b>'
+ '<a href="https://cheetah-vinyl.systeme.io/livre-commande" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
+ '<a class="alt" href="https://cheetah-vinyl.systeme.io/book-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div><!--/CVEBQ-->')
 
 MBAR_OLD = '<a href="news.html">News</a>'
 MBAR_NEW = '<a href="/ebook.html?utm_source=site&amp;utm_medium=mbar&amp;utm_campaign=livre">📖 <span data-l="fr">Livre</span><span data-l="en">Book</span></a>'

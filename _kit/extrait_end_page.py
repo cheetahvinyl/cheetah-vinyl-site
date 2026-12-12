@@ -8,12 +8,12 @@ W,H=1000,1417
 T={"fr":dict(tag="UN DISQUE, UNE HISTOIRE",t1="ET CE N’ÉTAIT QUE",t2="LE DÉBUT…",blk="29 autres chansons t’attendent.",
   body="Retrouve les artistes, les rencontres et les histoires qui ont façonné l’âge d’or du funk, de la soul et du disco.",
   chips=[["30 chansons cultes","108 pages illustrées"],["1976–1989","Playlist Spotify","Blind test à partager"]],
-  btn="Acheter le livre complet — 9,90 €",url="cheetahvinyl.com/acheter",link="https://cheetahvinyl.com/acheter/?utm_source=pdf&utm_medium=pdf&utm_campaign=livre",
+  btn="Acheter le livre complet — 9,99 €",url="cheetahvinyl.com/acheter",link="https://cheetahvinyl.com/acheter/?utm_source=pdf&utm_medium=pdf&utm_campaign=livre",
   pages=["ebook-page-2.jpg","ebook-page-3.jpg","ebook-page-4.jpg"],old="extrait-fr-08.jpg",pdf="extrait-livre-fr.pdf"),
  "en":dict(tag="ONE RECORD, ONE STORY",t1="AND THAT WAS JUST",t2="THE BEGINNING…",blk="29 more songs are waiting for you.",
   body="Meet the artists, the encounters and the stories that shaped the golden age of funk, soul and disco.",
   chips=[["30 iconic songs","106 illustrated pages"],["1976–1989","Spotify playlist","Music quiz to share"]],
-  btn="Buy the full book — €9.90",url="cheetahvinyl.com/buy",link="https://cheetahvinyl.com/buy/?utm_source=pdf&utm_medium=pdf&utm_campaign=livre",
+  btn="Buy the full book — €9.99",url="cheetahvinyl.com/buy",link="https://cheetahvinyl.com/buy/?utm_source=pdf&utm_medium=pdf&utm_campaign=livre",
   pages=["ebook-page-en-2.jpg","ebook-page-en-3.jpg","ebook-page-en-4.jpg"],old="extrait-en-08.jpg",pdf="extrait-livre-en.pdf")}
 def ctext(d,y,s,f,fill,sp=0):
     w=sum(d.textlength(c,font=f)+sp for c in s)-sp; x=(W-w)/2

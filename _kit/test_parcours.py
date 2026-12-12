@@ -41,7 +41,7 @@ for f in sorted(glob.glob("*.html")):
         else: broken.append(h)
     pages[f] = dict(
         links=sorted(internal - {f}), broken=broken,
-        buy=("payhip.com/b/" in t), nav=("<!--CVSNAV-->" in t) or f == "index.html",
+        buy=("cheetah-vinyl.systeme.io/" in t), nav=("<!--CVSNAV-->" in t) or f == "index.html",
         shop=("<!--CVSHOP-->" in t), mid=("<!--CVMID-->" in t), story=('<section id="recit">' in t),
         book_link=bool(re.search(r'href="/?(ebook|extrait)\.html', t)))
 
@@ -80,7 +80,7 @@ JS = r"""(lang)=>{
  document.documentElement.lang=lang; try{localStorage.setItem('cv-lang',lang)}catch(e){}
  const vis=e=>{if(!e)return false;const r=e.getBoundingClientRect();const s=getComputedStyle(e);
    return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none'&&e.offsetParent!==null||s.position==='fixed'&&r.width>0};
- const buys=[...document.querySelectorAll('a[href*="payhip.com/b/"]')].filter(vis);
+ const buys=[...document.querySelectorAll('a[href*="cheetah-vinyl.systeme.io/"]')].filter(vis);
  const nav=document.querySelector('.cvs-top, nav.explore');
  const navTop=nav?nav.getBoundingClientRect().top:null;
  const mb=[...document.querySelectorAll('.mbar a')].filter(vis).map(a=>a.textContent.trim());
@@ -135,7 +135,7 @@ for i in range(N):
     path, first_buy, first_offer = [], None, None
     for step in range(att):
         path.append(cur)
-        if pages[cur]["nav"] and first_offer is None: first_offer = step + 1      # bouton « Livre 9,90 € » en haut
+        if pages[cur]["nav"] and first_offer is None: first_offer = step + 1      # bouton « Livre 9,99 € » en haut
         if pages[cur]["buy"] and first_buy is None:
             # en haut de page : vu tout de suite ; en fin d'histoire ou de guide : seulement s'il lit jusqu'au bout
             # encart au milieu du récit : vu si le visiteur lit le début (hypothèse « debut »)
