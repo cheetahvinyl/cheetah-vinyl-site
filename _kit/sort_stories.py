@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Classe les cartes des sections #histoires et #africa de l'accueil par ordre alphabétique
+"""Classe les cartes des sections #histoires, #africa et #reggae de l'accueil par ordre alphabétique
 du nom de l'artiste ou du groupe (sans « The », sans accents). Idempotent.
 Usage : python3 _kit/sort_stories.py   (depuis la racine du site)"""
 import re, os, unicodedata, html
@@ -13,7 +13,7 @@ def key(c):
     who = re.sub(r'[^a-z0-9 ]', '', who)
     song = re.search(r'<div class="meta">(.*?)</div>', c, re.S).group(1).lower()
     return (who, song)
-for sid in ("histoires", "africa"):
+for sid in ("histoires", "africa", "reggae"):
     i = s.index(f'id="{sid}"'); a = s.index('<div class="crate">', i) + len('<div class="crate">')
     b = re.compile(r'</div>\s*</section>').search(s, a).start()
     cards = re.findall(r'<a class="story.*?</a>', s[a:b], re.S)
