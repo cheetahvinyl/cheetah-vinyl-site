@@ -311,5 +311,5 @@ h3{font-family:var(--display);font-weight:400;font-size:clamp(24px,3.2vw,30px);m
 <div id="cvc" role="dialog" aria-live="polite" aria-label="Cookies" hidden><p><span data-l="fr">Cookies de mesure d'audience (Google Analytics), seulement avec votre accord.</span><span data-l="en">Audience cookies (Google Analytics), only with your consent.</span></p><div class="b"><button class="y" type="button" data-c="granted"><span data-l="fr">Accepter</span><span data-l="en">Accept</span></button><button class="n" type="button" data-c="denied"><span data-l="fr">Refuser</span><span data-l="en">Decline</span></button></div></div>
 <script>(function(){var b=document.getElementById('cvc'),v=null;try{v=localStorage.getItem('cv_consent')}catch(e){}if(!v)b.hidden=false;b.addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;var c=t.getAttribute('data-c');try{localStorage.setItem('cv_consent',c)}catch(e){}if(c==='granted')gtag('consent','update',{analytics_storage:'granted'});b.hidden=true;});})();</script><!--/CONSENT-->
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js"));</script>
-<script src="/prix.js" defer></script></body>
+<script src="/prix.js?v=2" defer></script></body>
 </html>
