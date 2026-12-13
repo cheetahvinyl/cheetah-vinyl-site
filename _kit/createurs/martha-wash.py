@@ -13,8 +13,8 @@ CFG = {
  "person": {"name": "Martha Wash", "birth": "1953-12-28"},
  "kicker": ("Créateurs · Chanteuse", "Creators · Singer"),
  "h1": "Martha<br><em>Wash</em>",
- "lede": ("La voix de quinze n°1 dans les clubs. Pendant des années, on a mis d’autres visages sur sa voix. Elle s’est battue pour que son nom revienne.",
-          "The voice of fifteen club No. 1s. For years, other faces were put on her voice. She fought to get her name back."),
+ "lede": ("La voix de quinze n°1 dans les clubs. Pendant des années, on a mis d’autres visages sur sa voix. Elle s’est battue pour que son nom soit reconnu.",
+          "The voice of fifteen club No. 1s. For years, other faces were put on her voice. She fought for her name to be recognised."),
  "chips": [("The Voice", "The Voice"), ("It’s Raining Men", "It’s Raining Men"), ("Everybody Dance Now", "Everybody Dance Now"), ("15 n°1 dance", "15 dance No. 1s")],
  "h2": ("La voix qu’on avait effacée", "The voice they erased"),
  "sources": [
