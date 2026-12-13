@@ -29,6 +29,9 @@ CREATORS = {
     "burt-bacharach": [r"Burt Bacharach"],
     "luther-vandross": [r"Luther Vandross"],
     "louis-johnson": [r"Louis Johnson"],
+    "martha-wash": [r"Martha Wash"],
+    "herbie-hancock": [r"Herbie Hancock"],
+    "arif-mardin": [r"Arif Mardin"],
 }
 SP = r"(?:\s|&nbsp;|&#160;| )+"
 
