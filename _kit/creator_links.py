@@ -27,6 +27,7 @@ CREATORS = {
     "clyde-stubblefield": [r"Clyde Stubblefield"],
     "ndugu-chancler": [r"Ndugu Chancler"],
     "burt-bacharach": [r"Burt Bacharach"],
+    "luther-vandross": [r"Luther Vandross"],
 }
 SP = r"(?:\s|&nbsp;|&#160;| )+"
 
