@@ -28,6 +28,7 @@ CREATORS = {
     "ndugu-chancler": [r"Ndugu Chancler"],
     "burt-bacharach": [r"Burt Bacharach"],
     "luther-vandross": [r"Luther Vandross"],
+    "louis-johnson": [r"Louis Johnson"],
 }
 SP = r"(?:\s|&nbsp;|&#160;| )+"
 
