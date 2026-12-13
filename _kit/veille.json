@@ -1,0 +1,1455 @@
+{
+ "pages": {
+  "a-taste-of-honey-boogie-oogie-oogie.html": {
+   "verifie": "2026-12-13T08:39",
+   "maj": null,
+   "note": "Juste. Typographie et libellés anglais corrigés ; 2 sources ajoutées (Official Charts, RIAA)."
+  },
+  "africa-001-miriam-makeba.html": {
+   "verifie": "2026-12-13T08:39",
+   "maj": "2026-12-13T08:39",
+   "note": "« Top 10 mondial » remplacé par n°12 du Hot 100 et n°7 R&B ; repère 1959 simplifié ; film The Road Home ajouté ; 3 sources ajoutées."
+  },
+  "africa-002-fela-kuti.html": {
+   "verifie": "2026-12-13T08:39",
+   "maj": "2026-12-13T08:39",
+   "note": "Grammy Hall of Fame (2025), Grammy pour l’ensemble de sa carrière et Rock & Roll Hall of Fame (2026) ajoutés ; description allégée ; 4 sources ajoutées."
+  },
+  "africa-003-manu-dibango.html": {
+   "verifie": "2026-12-13T08:39",
+   "maj": "2026-12-13T08:39",
+   "note": "Nominations aux Grammys attribuées à « Soul Makossa » et non à l’album ; départ « en France » à 15 ans ; 2 sources ajoutées."
+  },
+  "africa-004-salif-keita.html": {
+   "verifie": "2026-12-13T08:39",
+   "maj": "2026-12-13T08:39",
+   "note": "Rail Band : date 1967 corrigée (orchestre fondé en 1969-1970) ; 3 sources ajoutées."
+  },
+  "africa-005-grand-kalle.html": {
+   "verifie": "2026-12-13T08:39",
+   "maj": "2026-12-13T08:39",
+   "note": "Hôtel Plaza : lieu où logent les délégués et où joue l’orchestre, pas lieu des négociations ; phrase présente en anglais seulement retirée ; 3 sources ajoutées."
+  },
+  "africa-006-hugh-masekela.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-007-mory-kante.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-008-cesaria-evora.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-009-youssou-ndour.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-010-angelique-kidjo.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-011-mulatu-astatke.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-012-khaled.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-013-letta-mbulu.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-014-orchestra-baobab.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-015-ali-farka-toure.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "africa-016-osibisa.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "alicia-myers-i-want-to-thank-you.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "althea-donna-uptown-top-ranking.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "american-music-awards-1980-michael-jackson-donna-summer.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "amerie-1-thing.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "aminata-fall-saint-louis.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "anita-ward-ring-my-bell.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "aretha-franklin-jump-to-it.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "aretha-franklin-think-blues-brothers.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "baaba-maal-diahowo.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "babyface.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "baccara-yes-sir-i-can-boogie.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "balla-et-ses-balladins-paulette.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "ballake-sissoko-new-ancient-strings.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "barbara-kanam-largent.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "barrington-levy-here-i-come.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bee-gees-love-you-inside-out.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bee-gees-you-should-be-dancing.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bella-bellow-zelie.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bill-withers-aint-no-sunshine.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bill-withers-lovely-day.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "billy-ocean-caribbean-queen.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "black-box-ride-on-time.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "blackbyrds-mysterious-vibes.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bob-marley-jamming.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bob-marley-running-away.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "boney-m-daddy-cool.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "break-machine-street-dance.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "brothers-johnson-stomp.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bruce-swedien.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "burt-bacharach.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "cameo-candy.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "candi-staton-nights-on-broadway.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "carl-carlton-shes-a-bad-mama-jama.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "carrie-lucas-dance-with-you.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "cc-music-factory-martha-wash.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "cerrone-love-in-c-minor.html": {
+   "verifie": "2026-12-13T08:39",
+   "maj": "2026-12-13T08:39",
+   "note": "Réédition vinyle des 50 ans (Because Music, déc. 2026) ajoutée ; crédit d’écriture corrigé (Cerrone, Costandinos) ; 3 sources ajoutées."
+  },
+  "chaka-khan-fate-stardust.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chaka-khan-i-feel-for-you.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chaka-khan-im-every-woman.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chaka-khan-through-the-fire.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "change-paradise.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chemise-she-cant-love-you.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "cherrelle-alexander-oneal-saturday-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "cheryl-lynn-got-to-be-real.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chet-baker-my-funny-valentine.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chi-lites-are-you-my-woman.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chic-everybody-dance.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chic-i-want-your-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chic-le-freak.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chic-soup-for-one.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chicago-street-player.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "christopher-cross-sailing.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "clyde-stubblefield.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "commodores-brick-house.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "con-funk-shun-got-to-be-enough.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "corona-the-rhythm-of-the-night.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "coumba-gawlo-yo-male.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "crusaders-a-message-from-the-inner-city.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "curtis-mayfield-move-on-up.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "cybotron-clear.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "david-bowie-young-americans.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "dawn-penn-you-dont-love-me.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "dazz-band-let-it-whip.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "de-la-soul-ring-ring-ring.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "debarge-rhythm-of-the-night.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "diana-ross-love-hangover.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "dionne-warwick-walk-on-by.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "dolly-parton-i-will-always-love-you.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "donna-summer-bad-girls.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "donna-summer-love-to-love-you-baby.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "dynasty-ive-just-begun-to-love-you.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "earth-wind-fire-lets-groove.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "earth-wind-fire-september.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "eek-a-mouse-tell-them.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "emotions-best-of-my-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "ernesto-djedje-zibote.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "etta-james-at-last.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "etta-james-id-rather-go-blind.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "etta-james-somethings-got-a-hold-on-me.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "eumir-deodato.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "evelyn-king-love-come-down.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "evelyn-king-shame.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "evelyn-king-your-personal-touch.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "fat-larrys-band-act-like-you-know.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "gene-dunlap-party-in-me.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "george-benson-give-me-the-night.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "george-benson-love-x-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "george-duke-reach-for-it.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "giorgio-moroder.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "gladiators-hearsay.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "gloria-gaynor-i-will-survive.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "goorgoorlou-generique.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "grace-jones-pull-up-to-the-bumper.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "grandmaster-flash-the-message.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "gregory-isaacs-night-nurse.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "gwen-mccrae-keep-the-fire-burning.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "hall-oates-i-cant-go-for-that.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "herb-alpert-rise.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "herbie-hancock-rockit.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "imagination-just-an-illusion.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "imagination-music-and-lights.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "indeep-last-night-a-dj-saved-my-life.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "irene-cara-fame.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "irene-cara-sparkle.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "jacksons-blame-it-on-the-boogie.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "james-brown-cold-sweat.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "james-brown-sex-machine.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "jamiroquai-virtual-insanity.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "jimmy-jam-terry-lewis.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "jocelyn-brown-somebody-elses-guy.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "johnnie-taylor-what-about-my-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "jolie-detta-massu.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "joyce-sims-come-into-my-life.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "judy-mowatt-you-pour-sugar-on-me.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "june-lodge-someone-loves-you-honey.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kashif.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kine-lam-dogo.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kool-and-the-gang-fresh.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kool-and-the-gang-get-down-on-it.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kool-and-the-gang-hollywood-swinging.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kool-and-the-gang-ladies-night.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kool-and-the-gang-summer-madness.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kool-and-the-gang-take-my-heart.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kumpo-casamance.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kurtis-blow-christmas-rappin.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "kurtis-blow-the-breaks.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "lakeside-something-about-that-woman.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "leon-haywood-i-wanta-do-something-freaky.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "linda-lyndell-what-a-man.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "linn-lm-1.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "lonnie-liston-smith-a-garden-of-peace.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "louis-johnson-basse-slap.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "louis-johnson.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "love-unlimited-loves-theme.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "luther-vandross-never-too-much.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "luther-vandross.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "mac-band-roses-are-red.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "mac-gregor-nan-ye-li-kan.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "madonna-into-the-groove.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "magic-system-premier-gaou.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "manhattan-transfer-spice-of-life.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "marcus-miller.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "mark-morrison-return-of-the-mack.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "martin-campbell-hard-living.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "marvin-gaye-sexual-healing.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "marvin-gaye-whats-going-on.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "mazarati-100-mph.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "mcfadden-whitehead-aint-no-stoppin-us-now.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "melba-moore-loves-comin-at-ya.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "michael-jackson-billie-jean.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "michael-jackson-liberian-girl.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "michael-jackson-rock-with-you.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "michael-jackson-thriller.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "michael-mcdonald-i-keep-forgettin.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "midnight-star-midas-touch.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "miki-matsubara-mayonaka-no-door.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "milli-vanilli-girl-you-know-its-true.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "minnie-riperton-lovin-you.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "miriam-makeba-amampondo.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "mtume-juicy-fruit.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "musical-youth-pass-the-dutchie.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "ndeysaan-le-prix-du-pardon.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "ndugu-chancler.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "nile-rodgers-bernard-edwards.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "nile-rodgers-get-lucky.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "odyssey-going-back-to-my-roots.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "oliver-cheatham-get-down-saturday-night.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "ollie-jerry-theres-no-stopping-us.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "oumou-sangare-diaraby-nene.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "oumou-sangare-yayoroba.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "patrice-rushen-forget-me-nots.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "patrick-hernandez-born-to-be-alive.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "pointer-sisters-dare-me.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "positive-force-we-got-the-funk.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "prince-when-doves-cry.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "quincy-jones.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "raydio-its-time-to-party-now.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "rene-and-angela-i-love-you-more.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "rene-and-angela-ill-be-good.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "rick-james-give-it-to-me-baby.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "rick-james-super-freak.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "roberta-flack-donny-hathaway-back-together-again.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "robin-s-show-me-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "rockwell-somebodys-watching-me.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "rod-temperton.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "roland-tr-808.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "rufus-chaka-khan-aint-nobody.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sabrina-boys-summertime-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sade-no-ordinary-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sade-nothing-can-come-between-us.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sade-smooth-operator.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "salif-keita-ambassadeurs-ntoman.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "shabba-ranks-ting-a-ling.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "shakatak-down-on-the-street.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "shalamar-a-night-to-remember.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "silver-convention-fly-robin-fly.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sister-nancy-bam-bam.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sister-sledge-thinking-of-you.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "slave-just-a-touch-of-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "snap-the-power.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sophia-george-girlie-girlie.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sos-band-just-be-good-to-me.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sos-band-take-your-time.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "soul-for-real-every-little-thing-i-do.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "spinners-its-a-shame-monie-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "starsky-et-hutch-generique.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "steel-pulse-chant-a-psalm.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "steel-pulse-your-house.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "stevie-wonder-isnt-she-lovely.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "stevie-wonder-pastime-paradise.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "stevie-wonder-superstition.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sugarhill-gang-rappers-delight.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "super-diamono-nila.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "supremes-ed-sullivan-1970.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "syli-orchestre-national-alger-1969.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "tavares-heaven-must-be-missing-an-angel.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "technotronic-pump-up-the-jam.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "teena-marie-square-biz.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "tewolde-redda-eritreas-guitar-pioneer.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "tom-browne-funkin-for-jamaica.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "tom-tom-club-genius-of-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "toumani-diabate-kora.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "ultra-nate-free.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "vanity-6-nasty-girl.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "whispers-and-the-beat-goes-on.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "whispers-keep-on-lovin-me.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "whispers-rock-steady.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "whitesnake-is-this-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "willie-hutch-tell-me-why-has-our-love-turned-cold.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "womack-womack-teardrops.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "yarbrough-peoples-dont-stop-the-music.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "yellowman-this-old-man.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "young-and-company-i-like.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "youssou-ndour-7-seconds.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "youssou-ndour-live-television.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "youssou-ndour-sama-dom-athenes-1987.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "zao-ancien-combattant.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  }
+ },
+ "actu": [
+  {
+   "date": "2026-12-04",
+   "titre": "Cerrone : réédition vinyle des 50 ans de Love in C Minor (Because Music)",
+   "url": "https://leclaireur.fnac.com/article/702724-cerrone-love-in-c-minor-quelle-est-lhistoire-incroyable-de-lalbum/",
+   "page": "cerrone-love-in-c-minor.html",
+   "decision": "ajoutée à l’article"
+  },
+  {
+   "date": "2026-12-04",
+   "titre": "Disparition du producteur reggae Hyman « Jah Life » Wright",
+   "url": "https://jamaicaobserver.com/2026/12/09/reggae-producer-hyman-jah-life-wright-dies-74",
+   "page": "barrington-levy-here-i-come.html",
+   "decision": "l’article ne le cite pas : aucun changement"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Disparition de Maceo Parker",
+   "url": "https://drgnews.com/2026/12/02/james-brown-p-funk-and-prince-saxophonist-maceo-parker-dies/",
+   "page": null,
+   "decision": "aucun article ne le cite : aucun changement"
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Prince : édition augmentée de 3121",
+   "url": "https://theseconddisc.com/2026/12/11/release-round-up-december-11-2026/",
+   "page": null,
+   "decision": "ne concerne pas « When Doves Cry » : aucun changement"
+  },
+  {
+   "date": "2026-12-01",
+   "titre": "Disparition de Jose Chameleone",
+   "url": "https://afroyard.net/african-music-week-december-2026-recap",
+   "page": null,
+   "decision": "pas d’article sur le site"
+  },
+  {
+   "date": "2026-11-14",
+   "titre": "Fela Kuti au Rock & Roll Hall of Fame",
+   "url": "https://allafrica.com/stories/202611160175.html",
+   "page": "africa-002-fela-kuti.html",
+   "decision": "ajouté à l’article"
+  },
+  {
+   "date": "2026-04-23",
+   "titre": "Film The Road Home (Miriam Makeba et Hugh Masekela) annoncé",
+   "url": "https://au.variety.com/2026/film/global/cynthia-erivo-thabo-rametsi-guy-pearce-the-road-home-cannes-35858/",
+   "page": "africa-001-miriam-makeba.html",
+   "decision": "ajouté ; à reporter sur africa-006-hugh-masekela.html à son passage"
+  },
+  {
+   "date": "2026-10-23",
+   "titre": "Bob Sinclar revisite Soul Makossa",
+   "url": "https://magneticmag.com/2026/11/bob-sinclar-revisits-manu-dibangos-historic-soul-makossa/",
+   "page": "africa-003-manu-dibango.html",
+   "decision": "une seule source solide : en attente d’une seconde"
+  },
+  {
+   "date": "2026-07-24",
+   "titre": "Nouvelle version de Mandjou (MoBlack, Bedouin, Feki Station) chez Decca France",
+   "url": "https://mixmagmena.com/read/bedouin-moblack-feki-station-salif-keita-mandjou-news",
+   "page": "africa-004-salif-keita.html",
+   "decision": "non ajouté (apport jugé mince) ; à revoir"
+  }
+ ],
+ "journal": [
+  {
+   "date": "2026-12-13T08:39",
+   "page": "cerrone-love-in-c-minor.html",
+   "type": "contenu",
+   "detail": "Réédition vinyle des 50 ans (Because Music, déc. 2026) ajoutée ; crédit d’écriture corrigé (Cerrone, Costandinos) ; 3 sources ajoutées."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "a-taste-of-honey-boogie-oogie-oogie.html",
+   "type": "langue",
+   "detail": "Juste. Typographie et libellés anglais corrigés ; 2 sources ajoutées (Official Charts, RIAA)."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-001-miriam-makeba.html",
+   "type": "contenu",
+   "detail": "« Top 10 mondial » remplacé par n°12 du Hot 100 et n°7 R&B ; repère 1959 simplifié ; film The Road Home ajouté ; 3 sources ajoutées."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-002-fela-kuti.html",
+   "type": "contenu",
+   "detail": "Grammy Hall of Fame (2025), Grammy pour l’ensemble de sa carrière et Rock & Roll Hall of Fame (2026) ajoutés ; description allégée ; 4 sources ajoutées."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-003-manu-dibango.html",
+   "type": "contenu",
+   "detail": "Nominations aux Grammys attribuées à « Soul Makossa » et non à l’album ; départ « en France » à 15 ans ; 2 sources ajoutées."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-004-salif-keita.html",
+   "type": "contenu",
+   "detail": "Rail Band : date 1967 corrigée (orchestre fondé en 1969-1970) ; 3 sources ajoutées."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-005-grand-kalle.html",
+   "type": "contenu",
+   "detail": "Hôtel Plaza : lieu où logent les délégués et où joue l’orchestre, pas lieu des négociations ; phrase présente en anglais seulement retirée ; 3 sources ajoutées."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "cerrone-love-in-c-minor.html",
+   "type": "langue",
+   "detail": "16 espaces insécables posées (guillemets, deux-points) ; libellés et dates anglais corrigés"
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "a-taste-of-honey-boogie-oogie-oogie.html",
+   "type": "langue",
+   "detail": "13 espaces insécables posées (guillemets, deux-points) ; libellés et dates anglais corrigés"
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-001-miriam-makeba.html",
+   "type": "langue",
+   "detail": "16 espaces insécables posées (guillemets, deux-points) ; libellés et dates anglais corrigés"
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-002-fela-kuti.html",
+   "type": "langue",
+   "detail": "7 espaces insécables posées (guillemets, deux-points) ; libellés et dates anglais corrigés"
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-003-manu-dibango.html",
+   "type": "langue",
+   "detail": "16 espaces insécables posées (guillemets, deux-points) ; libellés et dates anglais corrigés"
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-005-grand-kalle.html",
+   "type": "langue",
+   "detail": "8 espaces insécables posées (guillemets, deux-points) ; libellés et dates anglais corrigés"
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "cerrone-love-in-c-minor.html",
+   "type": "a-verifier",
+   "detail": "Repère « 1976 : MIDEM et signature chez Atlantic » : probablement janvier 1977 (album enregistré à l’automne 1976), aucune source lue ne date le MIDEM. Rôle exact de Don Ray (arrangeur ? claviers ?) : retiré du crédit d’écriture, Discogs injoignable."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "a-taste-of-honey-boogie-oogie-oogie.html",
+   "type": "a-verifier",
+   "detail": "Qui lance la phrase au micro ? Songfacts dit Janice-Marie Johnson (version de l’article), EURweb dit la guitariste Hazel Payne."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-002-fela-kuti.html",
+   "type": "a-verifier",
+   "detail": "Zombie : 1976 (sortie nigériane, site officiel « 1976/1977 », NPR) ou 1977 (BlackPast, Al Jazeera). Ouverture du Shrine : 1971 ou 1972 selon les sources. Laissé tel quel."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-005-grand-kalle.html",
+   "type": "a-verifier",
+   "detail": "African Fiesta : fondé en 1962 ou 1963 selon les pages. À Bruxelles, l’orchestre mêlait des musiciens d’African Jazz et d’O.K. Jazz (non précisé dans l’article)."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "africa-001-miriam-makeba.html",
+   "type": "a-verifier",
+   "detail": "Années avec les Manhattan Brothers (1954-1957 selon SAHO, autres dates ailleurs). « La première voix à faire entendre la musique africaine au monde entier » : formule éditoriale non vérifiable."
+  },
+  {
+   "date": "2026-12-13T08:39",
+   "page": "_kit/shop.py",
+   "type": "kit",
+   "detail": "shop.py n’est pas neutre aujourd’hui : relancé, il déplace la barre des rayons avant le bandeau cookies sur environ 260 pages (dont news.html). Non lancé pendant ce tour."
+  }
+ ]
+}
