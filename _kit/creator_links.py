@@ -33,6 +33,9 @@ CREATORS = {
     "herbie-hancock": [r"Herbie Hancock"],
     "arif-mardin": [r"Arif Mardin"],
     "george-duke": [r"George Duke"],
+    "james-gadson": [r"James Gadson"],
+    "greg-phillinganes": [r"Greg Phillinganes"],
+    "john-robinson": [r"John « JR » Robinson", r"John \"JR\" Robinson", r"John Robinson", r"JR Robinson"],
     "ronald-bell-george-brown": [r"Ronald Bell", r"Ronald « Khalis » Bell", r"George Brown", r"George « Funky » Brown"],
 }
 SP = r"(?:\s|&nbsp;|&#160;| )+"
