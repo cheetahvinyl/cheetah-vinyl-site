@@ -13,7 +13,7 @@ self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET') return;
   const u = new URL(r.url);
-  if (u.origin !== location.origin) return; // Payhip, Google, TikTok… jamais interceptés
+  if (u.origin !== location.origin) return; // Systeme.io, Google, TikTok… jamais interceptés
   if (r.mode === 'navigate') {
     e.respondWith(fetch(r).then(res => {
       if (res.ok) { const c = res.clone(); caches.open(V).then(k => k.put(r, c)); }

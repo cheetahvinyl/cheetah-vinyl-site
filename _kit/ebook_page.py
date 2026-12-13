@@ -3,7 +3,7 @@
 Modifier BUY_FR / BUY_EN / PRICE puis relancer : python3 _kit/ebook_page.py"""
 import json, html, re, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BUY_FR = os.environ.get("BUY_FR", "https://cheetah-vinyl.systeme.io/livre-commande")   # lien Payhip/Gumroad/Stan… édition française
+BUY_FR = os.environ.get("BUY_FR", "https://cheetah-vinyl.systeme.io/livre-commande")   # lien Systeme.io, édition française
 BUY_EN = os.environ.get("BUY_EN", "https://cheetah-vinyl.systeme.io/book-eur-order")   # lien édition anglaise
 PRICE = os.environ.get("PRICE", "9,99 €")
 PRICE_EN = os.environ.get("PRICE_EN", "€9.99")
