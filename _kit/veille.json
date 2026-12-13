@@ -31,39 +31,39 @@
    "note": "Hôtel Plaza : lieu où logent les délégués et où joue l’orchestre, pas lieu des négociations ; phrase présente en anglais seulement retirée ; 3 sources ajoutées."
   },
   "africa-006-hugh-masekela.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-13T09:09",
+   "maj": "2026-12-13T09:09",
+   "note": "« Son auteur » corrigé (le morceau est signé Philemon Hou) ; Huddleston « père » et non « archevêque » ; Jazz Epistles reformulé ; film The Road Home ajouté ; description allégée ; 7 sources ajoutées."
   },
   "africa-007-mory-kante.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-13T09:09",
+   "maj": "2026-12-13T09:09",
+   "note": "Chapeau corrigé (premier single africain au million ; « le plus vendu » vaut pour l’album) ; remix Hardfloor classé en 1995, autres remixes en 1996 ; « Africa Stop Ebola » présenté comme titre collectif ; 5 sources ajoutées."
   },
   "africa-008-cesaria-evora.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-13T09:09",
+   "maj": "2026-12-13T09:09",
+   "note": "Catégorie exacte du Grammy 2004 ; album d’inédits Reina da Morna (oct. 2026) ajouté ; 4 sources ajoutées."
   },
   "africa-009-youssou-ndour.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-13T09:09",
+   "maj": "2026-12-13T09:09",
+   "note": "« Premier Grammy » devient « un Grammy » (il n’en a qu’un) ; album Éclairer le monde – Light the World (2025), prix Sacem et nomination aux Grammys 2026 ajoutés ; 6 sources ajoutées."
   },
   "africa-010-angelique-kidjo.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-13T09:09",
+   "maj": "2026-12-13T09:09",
+   "note": "Album HOPE!! (avril 2026) et étoile sur le Hollywood Walk of Fame (18 août 2026) ajoutés ; « père musicien » retiré (sources contradictoires) ; 6 sources ajoutées."
   },
   "africa-011-mulatu-astatke.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-13T09:09",
+   "maj": "2026-12-13T09:09",
+   "note": "Samples : Kanye West et Madlib (non confirmés) remplacés par K’naan et Cut Chemist ; Éthiopiques : 31 volumes (2026) ; album Mulatu Plays Mulatu et tournée d’adieu (2025) ajoutés ; 6 sources ajoutées."
   },
   "africa-012-khaled.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-13T09:09",
+   "maj": "2026-12-13T09:09",
+   "note": "1985 : « sacré roi du raï » au lieu de « prend le nom de Cheb Khaled » ; C’est la vie : l’album, plus de 4 millions ; 1, 2, 3 Soleils est un concert ; Victoire datée de 1997 ; miroir IPFS remplacé par Wikipédia ; 4 sources ajoutées."
   },
   "africa-013-letta-mbulu.html": {
    "verifie": null,
@@ -1319,7 +1319,7 @@
    "titre": "Film The Road Home (Miriam Makeba et Hugh Masekela) annoncé",
    "url": "https://au.variety.com/2026/film/global/cynthia-erivo-thabo-rametsi-guy-pearce-the-road-home-cannes-35858/",
    "page": "africa-001-miriam-makeba.html",
-   "decision": "ajouté ; à reporter sur africa-006-hugh-masekela.html à son passage"
+   "decision": "ajouté aux articles Makeba (001) et Masekela (006)"
   },
   {
    "date": "2026-10-23",
@@ -1334,6 +1334,34 @@
    "url": "https://mixmagmena.com/read/bedouin-moblack-feki-station-salif-keita-mandjou-news",
    "page": "africa-004-salif-keita.html",
    "decision": "non ajouté (apport jugé mince) ; à revoir"
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Disparition de Sir Lloyd Roberts, DJ reggae de Londres",
+   "url": "https://antigua.news/2026/12/11/sir-lloyd-roberts-obituary-london-reggae-lovers-rock-notting-hill-carnival",
+   "page": null,
+   "decision": "aucun article ne le cite : aucun changement"
+  },
+  {
+   "date": "2026-08-18",
+   "titre": "Angélique Kidjo : étoile sur le Hollywood Walk of Fame et album HOPE!!",
+   "url": "https://www.okayafrica.com/angelique-kidjo-is-officially-the-first-african-musician-to-get-a-star-on-hollywood-walk-of-fame/1437986",
+   "page": "africa-010-angelique-kidjo.html",
+   "decision": "ajouté à l’article"
+  },
+  {
+   "date": "2026-10-16",
+   "titre": "Cesária Évora : album d’inédits Reina da Morna",
+   "url": "https://forbesafricalusofona.com/?p=177166",
+   "page": "africa-008-cesaria-evora.html",
+   "decision": "ajouté à l’article"
+  },
+  {
+   "date": "2026-04-01",
+   "titre": "Éthiopiques 31 (Muluken Mèllèssè)",
+   "url": "https://www.songlines.co.uk/review/ethiopiques-31",
+   "page": "africa-011-mulatu-astatke.html",
+   "decision": "chiffre mis à jour (31 volumes)"
   }
  ],
  "journal": [
@@ -1450,6 +1478,139 @@
    "page": "_kit/shop.py",
    "type": "kit",
    "detail": "shop.py n’est pas neutre aujourd’hui : relancé, il déplace la barre des rayons avant le bandeau cookies sur environ 260 pages (dont news.html). Non lancé pendant ce tour."
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-006-hugh-masekela.html",
+   "type": "contenu",
+   "detail": "« Son auteur » corrigé (le morceau est signé Philemon Hou) ; Huddleston « père » et non « archevêque » ; Jazz Epistles reformulé ; film The Road Home ajouté ; description allégée ; 7 sources ajoutées.",
+   "source": "Songfacts, KQED/NPR, BlackPast, Variety"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-007-mory-kante.html",
+   "type": "contenu",
+   "detail": "Chapeau corrigé (premier single africain au million ; « le plus vendu » vaut pour l’album) ; remix Hardfloor classé en 1995, autres remixes en 1996 ; « Africa Stop Ebola » présenté comme titre collectif ; 5 sources ajoutées.",
+   "source": "Official Charts, The Guardian, Euronews"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-008-cesaria-evora.html",
+   "type": "contenu",
+   "detail": "Catégorie exacte du Grammy 2004 ; album d’inédits Reina da Morna (oct. 2026) ajouté ; 4 sources ajoutées.",
+   "source": "Grammy.com, Observador, Forbes África Lusófona"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-009-youssou-ndour.html",
+   "type": "contenu",
+   "detail": "« Premier Grammy » devient « un Grammy » (il n’en a qu’un) ; album Éclairer le monde – Light the World (2025), prix Sacem et nomination aux Grammys 2026 ajoutés ; 6 sources ajoutées.",
+   "source": "Grammy.com, Afropop, Seneweb, AllAfrica"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-010-angelique-kidjo.html",
+   "type": "contenu",
+   "detail": "Album HOPE!! (avril 2026) et étoile sur le Hollywood Walk of Fame (18 août 2026) ajoutés ; « père musicien » retiré (sources contradictoires) ; 6 sources ajoutées.",
+   "source": "OkayAfrica, Euronews, Grammy.com"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-011-mulatu-astatke.html",
+   "type": "contenu",
+   "detail": "Samples : Kanye West et Madlib (non confirmés) remplacés par K’naan et Cut Chemist ; Éthiopiques : 31 volumes (2026) ; album Mulatu Plays Mulatu et tournée d’adieu (2025) ajoutés ; 6 sources ajoutées.",
+   "source": "OkayAfrica, Songlines, Music In Africa, The Line of Best Fit"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-012-khaled.html",
+   "type": "contenu",
+   "detail": "1985 : « sacré roi du raï » au lieu de « prend le nom de Cheb Khaled » ; C’est la vie : l’album, plus de 4 millions ; 1, 2, 3 Soleils est un concert ; Victoire datée de 1997 ; miroir IPFS remplacé par Wikipédia ; 4 sources ajoutées.",
+   "source": "Wikipedia, NPR, Pure Charts"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-006-hugh-masekela.html",
+   "type": "langue",
+   "detail": "14 espaces insécables ; pastille « 3 Grammys en nomination » → « 3 nominations aux Grammys » ; « R&B » encodé ; date et ponctuation anglaises à l’américaine"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-007-mory-kante.html",
+   "type": "langue",
+   "detail": "10 espaces insécables ; phrase anglaise sur ses parents corrigée ; « renowned griot family » → « great family of griots » ; date anglaise"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-008-cesaria-evora.html",
+   "type": "langue",
+   "detail": "10 espaces insécables ; 5 corrections d’anglais (« stops music » → « quits music », « at her first album » → « when her first album comes out », virgule, guillemets, date)"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-009-youssou-ndour.html",
+   "type": "langue",
+   "detail": "14 espaces insécables ; En chiffres « 16 ans » lisible en anglais ; « goes round » → « goes around » ; articles et ponctuation anglais ; date"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-010-angelique-kidjo.html",
+   "type": "langue",
+   "detail": "11 espaces insécables ; « colourful » → « colorful » ; « earns her first » → « earns her her first » ; « signs to » → « signs with » ; ponctuation"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-011-mulatu-astatke.html",
+   "type": "langue",
+   "detail": "6 espaces insécables ; 6 corrections d’anglais (« enrols » → « enrolls », « like nothing familiar » → « unlike anything familiar »…) ; crédit « percussion » en anglais ; date"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-012-khaled.html",
+   "type": "langue",
+   "detail": "13 espaces insécables ; « the Cinq Étoiles » → « Les Cinq Étoiles » ; « hears it » → « hears him » ; ponctuation et date anglaises"
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-006-hugh-masekela.html",
+   "type": "a-verifier",
+   "detail": "« 4 millions d’exemplaires » ne repose que sur Wikipédia (pas de certification trouvée). Film vu à 14 ans ou plus tôt selon les sources. The Road Home : dernier état lu = tournage en cours fin juillet 2026, pas de date de sortie."
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-007-mory-kante.html",
+   "type": "a-verifier",
+   "detail": "Départ au Mali à 7 ans (Universalis, RFI) ou à 15 ans (The Guardian) ; « apprend la kora » à cet âge porté par Wikipédia seul. « Été 1988 » : n°1 nationaux en mai-juin, n°1 européen fin juin-juillet."
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-008-cesaria-evora.html",
+   "type": "a-verifier",
+   "detail": "« 47 ans à son premier album » exact seulement si le disque sort après le 27 août 1988 (date précise non trouvée). Reina da Morna : jour exact de sortie non lu, d’où « octobre 2026 »."
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-009-youssou-ndour.html",
+   "type": "a-verifier",
+   "detail": "« 15 cassettes de 1982 à 1988 » : chiffre introuvable ailleurs (source Wikiwand injoignable ce tour), laissé tel quel. Étoile de Dakar : 1977, 1978 ou 1979 selon les sources. Le texte du bas dit « Le Reel » alors que le lien ouvre TikTok."
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-010-angelique-kidjo.html",
+   "type": "a-verifier",
+   "detail": "La page s’intitule « Agolo (1994) » mais la pochette, la pastille « Island · 1991 » et le crédit renvoient à Logozo ; « Agolo » est sur Ayé (1994) : à trancher. Naissance : Ouidah ou Cotonou selon les sources. Source doc.surf injoignable d’ici (à retester). Grammys : 3 nominations pour le 7 fév. 2027, chiffre « 5 » à revoir ensuite."
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-011-mulatu-astatke.html",
+   "type": "a-verifier",
+   "detail": "Entrée à Berklee : 1963, 1959 ou 1958 selon les sources (1963 gardé). « Devant l’empereur Haïlé Sélassié » : Wikipédia seul. Retour en Éthiopie : 1969 ou début des années 70."
+  },
+  {
+   "date": "2026-12-13T09:09",
+   "page": "africa-012-khaled.html",
+   "type": "a-verifier",
+   "detail": "Cinq Étoiles fondées à 14 ans (2 sources) ou à 10 ans (Wikipédia). Installation en France : 1985, 1986 ou 1989 selon les sources. « Clubs du bord de mer » non retrouvé. Nouveauté non ajoutée : « Didi » réinventée dans le film Dhurandhar: The Revenge (2026)."
   }
  ]
 }
