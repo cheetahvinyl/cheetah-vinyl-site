@@ -48,7 +48,7 @@ def shop(slug):
      '<div><div class="k"><span data-l="fr">Le livre cheetah vinyl</span><span data-l="en">The cheetah vinyl book</span></div>'
      '<h2><span data-l="fr">Tu connais la chanson. Pas l’histoire.</span><span data-l="en">You know the song. Not the story.</span></h2>'
      '<p><span data-l="fr">30 chansons cultes de la soul, du funk et du disco racontées de l’intérieur, avec une playlist Spotify et un blind test.</span><span data-l="en">30 iconic soul, funk and disco songs told from the inside, with a Spotify playlist and a music quiz.</span></p>'
-     '<p class="sp"><span data-l="fr">Par cheetah vinyl · plus de 49 000 abonnés sur TikTok, Facebook et Instagram</span><span data-l="en">By cheetah vinyl · 49,000+ followers on TikTok, Facebook and Instagram</span></p>'
+     '<p class="sp"><span data-l="fr">Par cheetah vinyl · plus de 74 000 abonnés sur TikTok, Facebook et Instagram</span><span data-l="en">By cheetah vinyl · 74,000+ followers on TikTok, Facebook and Instagram</span></p>'
      '<span class="pr"><span data-l="fr">9,99 €</span><span data-l="en">€9.99</span></span>'
      '<div class="bt"><a class="buy" href="https://cheetah-vinyl.systeme.io/livre-commande" data-buy="fr"><span data-l="fr">Acheter (FR)</span><span data-l="en">Buy (FR)</span> 🇫🇷</a>'
      '<a class="buy alt" href="https://cheetah-vinyl.systeme.io/book-eur-order" data-buy="en"><span data-l="fr">Acheter (EN)</span><span data-l="en">Buy (EN)</span> 🇬🇧</a></div>'
