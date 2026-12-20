@@ -66,9 +66,9 @@
    "note": "1985 : « sacré roi du raï » au lieu de « prend le nom de Cheb Khaled » ; C’est la vie : l’album, plus de 4 millions ; 1, 2, 3 Soleils est un concert ; Victoire datée de 1997 ; miroir IPFS remplacé par Wikipédia ; 4 sources ajoutées."
   },
   "africa-013-letta-mbulu.html": {
-   "verifie": null,
+   "verifie": "2026-12-20T05:46",
    "maj": null,
-   "note": ""
+   "note": "Juste. Dates anglaises au format américain ; libellé « Sources » bilingue. 3 liens non testés (Wikipédia, Red Bull Music Academy, Good Timin’)."
   },
   "africa-014-orchestra-baobab.html": {
    "verifie": "2026-12-13T13:08",
@@ -111,24 +111,24 @@
    "note": "Phrase « Elle meurt le… », repère 2002 et tuile « 72 ans » retirés (règle : dates seulement) ; Touki Bouki (1973) et hommage du 31 janvier 2026 au Musée des civilisations noires ajoutés ; 3 sources ajoutées (5 au total, il n’y en avait que 2)."
   },
   "anita-ward-ring-my-bell.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-20T05:46",
+   "maj": "2026-12-20T05:46",
+   "note": "« N°1 le soir de la Disco Demolition Night » corrigé : n°1 les 30 juin et 7 juillet 1979, « Bad Girls » lui succède le 14 juillet ; 3 sources ajoutées."
   },
   "aretha-franklin-jump-to-it.html": {
-   "verifie": null,
+   "verifie": "2026-12-20T05:46",
    "maj": null,
-   "note": ""
+   "note": "Juste. Dates anglaises au format américain ; libellés « Sources » et « miroir » bilingues."
   },
   "aretha-franklin-think-blues-brothers.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-20T05:46",
+   "maj": "2026-12-20T05:46",
+   "note": "Détail de costume « en peignoir et chaussons » retiré (aucune source) ; 2 sources ajoutées (5 au total)."
   },
   "baaba-maal-diahowo.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-20T05:46",
+   "maj": "2026-12-20T05:46",
+   "note": "« signe chez Mango en 1991 » corrigé (signé dès 1988) ; lieu d’enregistrement de Djam Leelii retiré (Bruxelles ou Paris selon les sources) ; Daande Lenol : « années 80 » (1984 ou 1985) ; 2 sources ajoutées."
   },
   "babyface.html": {
    "verifie": null,
@@ -236,9 +236,9 @@
    "note": ""
   },
   "cameo-candy.html": {
-   "verifie": null,
-   "maj": null,
-   "note": ""
+   "verifie": "2026-12-20T05:46",
+   "maj": "2026-12-20T05:46",
+   "note": "Brecker : « deux autres titres » remplacé par « ailleurs sur l’album » (crédits contradictoires) ; dates anglaises au format américain ; 3 sources ajoutées (5 au total, il n’y en avait que 2)."
   },
   "candi-staton-nights-on-broadway.html": {
    "verifie": null,
@@ -1309,6 +1309,111 @@
    "verifie": null,
    "maj": null,
    "note": ""
+  },
+  "bee-gees-stayin-alive.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bembeya-jazz-tama-tama.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "bob-marley-kinky-reggae.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "cheryl-lynn-shake-it-up-tonight.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "chic-dance-dance-dance.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "evelyn-king-im-in-love.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "freddie-mcgregor-big-ship.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "jimmy-cliff-reggae-night.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "junior-mama-used-to-say.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "mary-jane-girls-candy-man.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "nahawa-doumbia-banani.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "oum-kalthoum-alf-leila-wa-leila.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "patra-romantic-call.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "peter-tosh-dont-look-back.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "peter-tosh-johnny-b-goode.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "rick-james-mary-jane.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "salif-keita-souareba.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "sister-carol-international-style.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "tata-bambo-kouyate.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "u-roy-version-galore.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
+  },
+  "yande-codou-sene-diva-serere.html": {
+   "verifie": null,
+   "maj": null,
+   "note": ""
   }
  },
  "actu": [
@@ -1402,6 +1507,34 @@
    "url": "https://www.songlines.co.uk/review/ethiopiques-31",
    "page": "africa-011-mulatu-astatke.html",
    "decision": "chiffre mis à jour (31 volumes)"
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Disparition de Nathan Leftenant, cofondateur de Cameo",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/nathan-leftenant-funk-band-cameo-011250306.html",
+   "page": "cameo-candy.html",
+   "decision": "article revérifié ; rien ajouté (il n’y est pas cité ; date du 12 ou du 13 déc. selon les sources)"
+  },
+  {
+   "date": "2026-12-15",
+   "titre": "Earth, Wind & Fire : 32 concerts aux États-Unis à l’été 2027",
+   "url": "https://blackamericaweb.com/2026/12/15/earth-wind-fire-summer-2027-us-tour/",
+   "page": "earth-wind-fire-september.html",
+   "decision": "une seule source ; à voir quand les pages Earth, Wind & Fire passeront en rotation"
+  },
+  {
+   "date": "2026-10-18",
+   "titre": "Baaba Maal, Commandeur de l’Ordre national du Mali",
+   "url": "https://seneweb.com/en/news/Distinction/mali-baaba-maal-eleve-au-grade-de-commandeur-de-lordre-national_n_999001051.html",
+   "page": "baaba-maal-diahowo.html",
+   "decision": "une seule source : en attente d’une seconde"
+  },
+  {
+   "date": "2026-06-12",
+   "titre": "Aitch – RMB (Ring My Bell), sample d’Anita Ward",
+   "url": "https://www.songfacts.com/facts/aitch/rmb-ring-my-bell",
+   "page": "anita-ward-ring-my-bell.html",
+   "decision": "déjà dans l’article ; confirmé (sortie le 12 juin 2026)"
   }
  ],
  "journal": [
@@ -1809,6 +1942,106 @@
    "page": null,
    "type": "a-verifier",
    "detail": "Textes du kit : apostrophe droite dans le bandeau cookies (« d'audience ») ; « & » non échappé dans « Histoires soul, funk & disco » (bloc des rayons) ; espaces insécables absentes dans le bloc livre (« chaque semaine : », « C'est envoyé ! »)."
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "cameo-candy.html",
+   "type": "contenu",
+   "detail": "Brecker : « deux autres titres » remplacé par « ailleurs sur l’album » (crédits contradictoires) ; dates anglaises au format américain ; 3 sources ajoutées (5 au total, il n’y en avait que 2).",
+   "source": "Wikipedia (Candy, Word Up!, Cameo, Big Willie Style), Official Charts"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "cameo-candy.html",
+   "type": "langue",
+   "detail": "4 corrections : « 21 October 1986 » → « October 21, 1986 » ; dates des Repères bilingues (« 9 sept. 1986 » → « Sept. 9, 1986 » en anglais) ; « Sources : » → « Sources: » en anglais"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "cameo-candy.html",
+   "type": "a-verifier",
+   "detail": "Michael Brecker : la page Wikipédia de la chanson lui attribue le solo de « Candy », la page de l’album le crédite sur les titres 1, 4 et 5 seulement. Article court (5 repères) : à étoffer si tu veux. Nathan Leftenant, cofondateur de Cameo, a disparu (12 ou 13 déc. 2026 selon les sources, 73 ans) : l’article ne le cite pas, rien ajouté."
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "anita-ward-ring-my-bell.html",
+   "type": "contenu",
+   "detail": "« N°1 le soir de la Disco Demolition Night » corrigé : n°1 les 30 juin et 7 juillet 1979, « Bad Girls » lui succède le 14 juillet ; 3 sources ajoutées.",
+   "source": "Wikipedia (liste des n°1 du Hot 100 de 1979), Songfacts, BlackPast"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "anita-ward-ring-my-bell.html",
+   "type": "langue",
+   "detail": "4 corrections : « 12 July 1979 » → « July 12, 1979 » (2 fois) ; « football edits » → « soccer edits » ; « Sources: » en anglais"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "anita-ward-ring-my-bell.html",
+   "type": "a-verifier",
+   "detail": "Liens Goldmine et Yahoo (American Songwriter, People) non testés ce passage (outil de lecture limité aux adresses trouvées par la recherche) : la citation de Frederick Knight, Godspell, le quatuor gospel, « deux jours », Merv Griffin et « février 2026 » (Songfacts dit « début 2026 ») n’ont pas pu être relus. Stacy Lattisaw : 11 ans (Wikipédia, Songfacts) ou 12 ans (PBS). L’intertitre a changé : « N°1 l’été où l’on brûle le disco »."
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "aretha-franklin-think-blues-brothers.html",
+   "type": "contenu",
+   "detail": "Détail de costume « en peignoir et chaussons » retiré (aucune source) ; 2 sources ajoutées (5 au total).",
+   "source": "Open Culture, AwardsDaily, Entertainment Weekly, SlashFilm"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "aretha-franklin-think-blues-brothers.html",
+   "type": "langue",
+   "detail": "3 corrections : « 25 March 1942 – 16 August 2018 » → « March 25, 1942 – August 16, 2018 » ; « Matt “Guitar” Murphy » avec guillemets anglais en version anglaise ; « Sources: »"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "aretha-franklin-think-blues-brothers.html",
+   "type": "a-verifier",
+   "detail": "Lien Wikipédia « Think » non testé. AwardsDaily date « Think » de 1967 (1968 partout ailleurs, gardé). Article court (5 repères, 3 chiffres)."
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "baaba-maal-diahowo.html",
+   "type": "contenu",
+   "detail": "« signe chez Mango en 1991 » corrigé (signé dès 1988) ; lieu d’enregistrement de Djam Leelii retiré (Bruxelles ou Paris selon les sources) ; Daande Lenol : « années 80 » (1984 ou 1985) ; 2 sources ajoutées.",
+   "source": "BlackPast, Encyclopedia.com, Wikipedia (Mansour Seck), Afropop, Qobuz"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "baaba-maal-diahowo.html",
+   "type": "langue",
+   "detail": "1 correction : « Sources: » en anglais"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "baaba-maal-diahowo.html",
+   "type": "a-verifier",
+   "detail": "Liens Britannica et Casa África non testés ; « plage 4, 6:44 » non relu (liste des titres illisible sur Qobuz). L’article Afropop s’intitule « Four Essential Baaba Maal Tracks ». Actualité 2026 (une seule source chacune, non ajoutée) : Commandeur de l’Ordre national du Mali (18 oct.), hommage à Oslo (août), duo annoncé avec Wally Seck."
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "aretha-franklin-jump-to-it.html",
+   "type": "langue",
+   "detail": "6 corrections : dates anglaises au format américain (4) ; « miroir » → « mirror » et « Sources: » en version anglaise"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "africa-013-letta-mbulu.html",
+   "type": "langue",
+   "detail": "4 corrections : « 23 August 1942 » → « August 23, 1942 » (3 fois) ; « Sources: » en anglais"
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": "africa-013-letta-mbulu.html",
+   "type": "a-verifier",
+   "detail": "Non relus ce passage : Wikipédia, Red Bull Music Academy (citation « I knew I was a refugee »), Good Timin’ (Chaka Khan). City Press relu via Channel24, The Quietus et The Vinyl Factory via leurs archives. Lieu de naissance : Soweto (SAHO) mais elle dit être née à Umzinto dans City Press. Plaque bleue : une seule source."
+  },
+  {
+   "date": "2026-12-20T05:46",
+   "page": null,
+   "type": "a-verifier",
+   "detail": "Outil de lecture web : ce passage, seules les adresses renvoyées par la recherche ont pu être ouvertes ; les liens des pages non retrouvés par la recherche n’ont pas pu être testés. Tour réduit à 6 articles au lieu de 10. Aucun passage de la rédaction entre le 13 et le 20 déc."
   }
  ]
 }
